@@ -42,7 +42,7 @@ main:before{content:'';position:absolute;inset:0;z-index:-1;background:radial-gr
 h1{font-size:clamp(40px,6.3vh,72px);line-height:1.32;margin:5px 0 2px;letter-spacing:-.03em}em{font-style:normal;color:var(--accent)}
 p{color:var(--mut);margin:0 0 18px;line-height:1.8}
 .intro p{margin:0}
-#view{flex:1;min-height:0;width:100%;position:relative;touch-action:none;display:grid;place-items:center;direction:ltr;max-height:940px;margin:auto}
+#view{flex:1;min-height:0;width:100%;position:relative;touch-action:pan-y;display:grid;place-items:center;direction:ltr;max-height:940px;margin:auto}
 #map{position:absolute;width:min(100%,1440px,150vh);height:100%;transform-origin:center;will-change:transform}
 #links{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 #mind{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(42%,57vh);aspect-ratio:1.04;max-height:100%;border-radius:50%;outline-offset:-18px;transition:filter .4s}
@@ -101,8 +101,8 @@ article{padding:20px 16px}h2{font-size:23px}.top{padding:12px 16px}.row{padding:
 <body>
 <header>
 <button class="brand" data-home><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmY5NjY5IiBzdHJva2Utd2lkdGg9IjIuMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMjIgOWMwLTctMTEtNi0xMiAxLTUgMS02IDYtNSAxMC01IDQtMyAxMSAxIDEzLTEgNSAzIDkgOCA5IDMgNCA4IDIgOC0zem00IDBjMC03IDExLTYgMTIgMSA1IDEgNiA2IDUgMTAgNSA0IDMgMTEtMSAxMyAxIDUtMyA5LTggOS0zIDQtOCAyLTgtM3pNNiAyMGg2bDUgNnY2bTUtMTMtNy02TTcgMzRsNC00bTE1LTMgNy02di02bS03IDE4aDdsNS01Ii8+PGcgZmlsbD0iI2ZmOTY2OSIgc3Ryb2tlPSJub25lIj48Y2lyY2xlIGN4PSIxNyIgY3k9IjMzIiByPSIyLjUiLz48Y2lyY2xlIGN4PSIxNCIgY3k9IjEyIiByPSIyLjUiLz48Y2lyY2xlIGN4PSIzMyIgY3k9IjE0IiByPSIyLjUiLz48Y2lyY2xlIGN4PSIzOSIgY3k9IjI3IiByPSIyLjUiLz48L2c+PC9zdmc+" alt="" width="43" height="43"><span>إياد بندر السلمي<small>الذاكرة المشتركة</small></span></button>
-<button class="search" data-search><i data-i="search"></i><span>ابحث في الذاكرة…</span><kbd dir="ltr">Ctrl K</kbd></button>
-<div class="actions"><button class="primary" data-join><i data-i="plus"></i><span>أضف ذكاءً اصطناعيًا</span><b>إضافة مساعد</b></button><button class="square" data-private title="فتح فهرسي الخاص" aria-label="فتح فهرسي الخاص"><i data-i="lock"></i></button></div>
+<button class="search" aria-label="ابحث في الذاكرة" data-search><i data-i="search"></i><span>ابحث في الذاكرة…</span><kbd dir="ltr">Ctrl K</kbd></button>
+<div class="actions"><button class="primary" title="أضف ذكاءً اصطناعيًا خاصًا بك إلى الذاكرة المشتركة" data-join><i data-i="plus"></i><span>أضف ذكاءً اصطناعيًا</span><b>إضافة مساعد</b></button><button class="square" data-private title="فتح فهرسي الخاص" aria-label="فتح فهرسي الخاص"><i data-i="lock"></i></button></div>
 </header>
 <main>
 <div class="intro">
@@ -184,16 +184,17 @@ let p=new Path2D(d);if(i){c.globalCompositeOperation='source-over';line(c,p,'#15
 line(c,p,'#ff56211a',i?11:16);line(c,p,'#ff906426',i?3:5);line(c,p,i?'#ff966874':'#ff9f76ad',1.25);
 let sp=document.createElementNS('http://www.w3.org/2000/svg','path');sp.setAttribute('d',d);let len=sp.getTotalLength();
 let count=i?7:16;
+let samples=[];for(let s=0;s<len;s+=2.2)samples.push(sp.getPointAtLength(s));
 for(let k=0;k<count;k++){
 let last=null,phase=rand()*tau,offset=rand()*13-6.5,w=new Path2D();
-for(let a=0;a<len;a+=2.2){
-let {x,y}=sp.getPointAtLength(a),shift=offset+Math.sin(phase+a*.11)*2.9;
+for(let si=0;si<samples.length;si++){
+let a=si*2.2,{x,y}=samples[si],shift=offset+Math.sin(phase+a*.11)*2.9;
 x+=Math.cos(phase)*shift+rand()*1.4;y+=Math.sin(phase)*shift+rand()*1.4;
 if(last)w.lineTo(x,y);else w.moveTo(x,y);last=true;
 if(rand()<.29)dot(c,x,y,rand()*(i?1:1.2),'#ff985076')
 }
 line(c,w,i?'#ff956545':'#ff875341',.47)}
-for(let a=rand()*30;a<len;a+=23+rand()*65){let {x,y}=sp.getPointAtLength(a);light(c,x,y,13,'#ff643096');light(c,x,y,5,'#ff9753da');dot(c,x,y,rand()*1.45+.9,'#ffdeaf')}}
+for(let a=rand()*30;a<len;a+=23+rand()*65){let {x,y}=samples[Math.floor(a/2.2)]||samples.at(-1);light(c,x,y,13,'#ff643096');light(c,x,y,5,'#ff9753da');dot(c,x,y,rand()*1.45+.9,'#ffdeaf')}}
 c.restore()}
 for(let i=0;i<430;i++){let a=rand()*tau,r=195+rand()*45;dot(c,r*Math.cos(a),r*.9*Math.sin(a),rand()*.94,'rgba(255,157,101,'+rand()*.74+')')}
 }
@@ -223,7 +224,7 @@ for(let k=0;k<85;k++){let [x,y]=curve(p,rng());let v=(rng()-.5)*48;dot(c,x+v*rng
 }
 cancelAnimationFrame(anim);let last=-1e3;
 function draw(time){
-if(!reduce)anim=requestAnimationFrame(draw);if(time-last<42)return;last=time;
+if(!reduce)anim=requestAnimationFrame(draw);if(time-last<50||document.hidden||$('dialog').open)return;last=time;
 ctx.clearRect(0,0,w,h);ctx.drawImage(base,0,0,w,h);
 paths.forEach((p,i)=>{if(hover===i){line(ctx,p.path,p.c,2.6);line(ctx,p.path,p.c+'26',10)}
 let t=(time*.00025+p.off)%1,[x,y]=curve(p,t);light(ctx,x,y,10,p.c+'94');dot(ctx,x,y,1.8,'#fff2df')})}
@@ -312,6 +313,8 @@ async function noteView(n){
 let file=local.get(n.path),res=heading(n.title,'file')+noteLink(n.path,'افتح الملاحظة في GitHub');
 if(n.tag==='P16')res+=row('jamiah','ملفات حي الجامعة','اللوحات والعرض والمخطط','cap');
 if(n.tag==='P25')res+=row('ksu','ملتقى الجادة','العرض والبوستر','cap');
+let siblings=catalog.filter(m=>m!==n&&n.tag&&m.tag&&m.tag.replace(/b$/,'')===n.tag.replace(/b$/,''));
+if(siblings.length)res+='<h3>ملفات مرتبطة بالمشروع</h3>'+siblings.map(entry).join('');
 if(!file)return res+'<p>للقراءة داخل الخريطة، اختر مجلد الذاكرة من جهازك.</p>'+act('local','اختيار المجلد','folder');
 if(file.size>2000000)return res+'<p>الملف كبير للمعاينة. افتحه في GitHub.</p>';
 let src=await file.text(),refs=[...src.matchAll(/\[\[([^\]|#]+)/g)].map(m=>m[1].split('/').pop()),related=catalog.filter(x=>x!==n&&refs.includes(x.path.split('/').pop().slice(0,-3)));
@@ -323,6 +326,7 @@ let active='',epoch=0,query='';
 function go(page){if(page===active&&panel.open)return;location.hash=page}
 function home(){if(location.hash)history.pushState(null,'',location.pathname+location.search);show('')}
 async function show(page){
+if(article.querySelector('#toast'))document.body.append($('#toast'));
 let ticket=++epoch;if(!page){active='';prev='';query='';article.replaceChildren();panel.close();return}
 let g=groups.find(g=>g[0]===page),n=catalog.find(n=>'n'+n.num===page);
 if(g||page==='all'||page==='search')prev=page;
@@ -363,7 +367,7 @@ let input=article.querySelector('[type=search]');if(input){input.oninput=()=>{qu
 }
 async function copyValue(v){try{await navigator.clipboard.writeText(v);let msg=$('#notice')||$('#toast');if(msg.id==='toast')article.append(msg);msg.textContent='تم النسخ';msg.style.opacity=1;clearTimeout(toastTimer);toastTimer=setTimeout(()=>{msg.textContent='';msg.style.opacity=0;if(msg.id==='toast')document.body.append(msg)},2200)}catch{let a=document.createElement('input');a.value=v;article.append(a);a.select()}}
 function command(k){
-if(k==='local'){if(!$('#folder')){go('private');return}
+if(k==='local'){if(!$('#folder')){history.pushState(null,'','#private');show('private')}
 let input=$('#folder');input.onchange=async()=>{
 let files=[...input.files].map(f=>[f.webkitRelativePath.split('/').slice(1).join('/'),f]);
 if(!files.some(([n])=>n==='فهرس.md')||!files.some(([n])=>n==='00-ابدأ-هنا.md')){$('#notice').textContent='اختر المجلد الرئيسي الذي يحتوي على فهرس.md';return}
@@ -400,7 +404,7 @@ let bytes=Uint8Array.from(atob(raw),c=>c.charCodeAt(0));
 let body=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));let data=await new Response(body).json();local.clear();ingest(data);show('')}
 catch{show('private');$('#notice').textContent='تعذّر فتح هذه النسخة. اختر المجلد المحلي أو افتح الفهرس في GitHub.'}return}
 show(key)}
-window.onhashchange=route;window.onresize=()=>{zoom();wires()};brain();wires();route();document.fonts.ready.then(wires);
+window.onhashchange=route;window.onresize=()=>{zoom();wires()};route();wires();requestAnimationFrame(()=>requestAnimationFrame(brain));document.fonts.ready.then(wires);
 
 </script><!-- LobeHub brand icons
 MIT License
