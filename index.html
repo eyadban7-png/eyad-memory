@@ -95,16 +95,54 @@ main{padding-inline:0;height:calc(100svh - 70px);min-height:700px}.intro{padding
 article{padding:20px 16px}h2{font-size:23px}.top{padding:12px 16px}.row{padding:12px;gap:9px}}
 @media(max-width:480px){.branch{height:54px;width:42%;gap:6px;padding:0 8px}.branch span{font-size:15px}.branch small{font-size:11px}.intro p{font-size:13px}}
 @media(max-width:380px){.brand img{display:none}.branch small{display:none}.branch span{font-size:14px}.branch .badge{width:26px}.branch{height:46px}header{gap:5px;padding:0 9px}.actions{gap:5px}.primary{padding:0 8px}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}</style>
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}html{background:#070b14}body{background:#090d18}header{height:72px;background:#090d18;position:relative;z-index:2}.brand img{border-radius:50%;object-fit:cover}.intro{padding-top:clamp(13px,3vh,36px);position:relative;z-index:1}h1{font-size:clamp(34px,5.2vh,57px)}main{min-height:610px;height:calc(100svh - 72px);background:radial-gradient(ellipse at 53% 51%,#85463635,transparent 36%),radial-gradient(ellipse at 40% 50%,#23204870,transparent 70%),#060b17}
+main:before{display:none}#cosmos{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1}
+#map{width:min(100%,1480px,168vh)}#mind{width:min(41%,53vh);isolation:isolate}#mind canvas{animation:glow 7s ease-in-out infinite;transition:transform .55s;z-index:1}
+#mind:before,#mind:after{content:'';position:absolute;inset:25% -18%;border:1px solid #ffb68278;border-radius:50%;rotate:-23deg;box-shadow:0 0 15px #f8986c25;mask-image:linear-gradient(115deg,#000,transparent 43%,#000);pointer-events:none}
+#mind:after{inset:24% -11%;rotate:-26deg;border-color:#90ceff85}
+#mind:hover canvas{transform:scale(1.055) rotate(3deg)}
+.branch{background:linear-gradient(115deg,#0e1425ed,color-mix(in srgb,var(--hue) 9%,#0c1020));backdrop-filter:blur(12px);border-color:color-mix(in srgb,var(--hue) 40%,transparent);width:clamp(200px,17.8vw,244px);height:clamp(69px,9vh,89px);gap:12px}
+.branch span{max-width:calc(100% - 55px);font-size:clamp(16px,1.3vw,21px);line-height:1.5}
+.branch strong,.branch small,.cut{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.branch strong{font-weight:600}.branch .badge{border:1px solid color-mix(in srgb,var(--hue) 21%,transparent)}
+#hub{position:absolute;z-index:2;background:#0c1022e8;border:1px solid #ffbf9959;padding:8px 17px;border-radius:50px;bottom:14%;color:#ffddc6;font-size:15px;box-shadow:0 6px 24px #0007;white-space:nowrap}
+#hub:empty{display:none}
+@keyframes glow{0%,100%{filter:drop-shadow(0 0 17px #ff734d45)}50%{filter:brightness(1.14) drop-shadow(0 0 27px #ff734d59)}}
+@keyframes orbitIn{from{opacity:0;translate:var(--shift) 0;scale:.86}to{opacity:1;translate:0 0;scale:1}}
+.branch{animation:orbitIn .45s both;transform-origin:0 0}
+.tools{padding-bottom:clamp(12px,2.3vh,24px)}.agents{border:1px solid #fff2;padding:0 15px;background:#0c1120df}.agents button{min-height:40px}.tools nav{background:#0e1424de}.intro p{font-size:15px}
+#dock{display:flex;align-items:center;justify-content:center;gap:10px;z-index:2;padding:0 0 7px;width:100%}
+#dock button,.chip{background:#101727;border:1px solid #ffffff21;padding:9px 15px;border-radius:13px;font-size:15px;color:#e1e7f0;min-height:42px}
+#dock button:hover,.chip:hover,.chip.on{background:#2e2026;border-color:#e6906a99;color:#ffc395}
+#dock svg,.chip svg{width:18px;height:18px;color:var(--accent)}#dock .cut{max-width:min(21vw,250px)}#dock small{font-size:13px}
+dialog{width:min(710px,96vw);background:#0f1523;border-color:#fff2}.top{background:#0b111e}#crumb{flex-wrap:nowrap}#crumb button{white-space:nowrap}
+.bar,.tags{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:9px 0 15px}.chip{padding:7px 12px;min-height:38px;font-size:14px}
+.wrap{display:flex;align-items:stretch;gap:7px;margin:8px 0}.wrap .row{margin:0;flex:1;min-width:0}.pin{width:42px;border-radius:12px;border:1px solid #ffffff1a;color:#8796ad;background:#ffffff04;flex:none}.pin.on{color:#ffc579;background:#ffc5790b}.pin.on svg{fill:#ffc57939}
+.row b{max-width:90px;text-align:left}.row{line-height:1.55;min-height:56px}.row small{font-size:14px;margin-top:3px;line-height:1.5}.row>span{min-width:0}.row img{width:76px;height:55px;object-fit:cover;border-radius:8px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin:14px 0}.card{position:relative;min-width:0;text-align:right;display:block;border-radius:16px;border:1px solid #ffffff1c;background:#161d2f;overflow:hidden}.card img{width:100%;aspect-ratio:1.8;object-fit:cover;display:block}.card span{padding:12px;display:block;font-size:16px;font-weight:600}.card:hover{border-color:#ffab8199}
+.cover{width:100%;max-height:45vh;object-fit:contain;border-radius:14px;background:#09101a;margin-bottom:10px}
+.notes{white-space:normal;line-height:1.85;overflow-wrap:anywhere}.notes p{margin:9px 0;color:#d6dce8;font-size:16px}.notes h3{color:#ffbe99}.notes a{text-decoration:underline;color:#98cfff}
+.metadata{padding:13px;border-radius:13px;background:#1a2335;margin:10px 0;color:#cfdaed}
+#heat{display:block;width:100%;height:46vh;min-height:340px;touch-action:pan-y;border-radius:15px;background:radial-gradient(ellipse,#182540,#070e1a);cursor:crosshair}
+#detail{margin-top:10px;color:#fff}.legend{height:8px;border-radius:6px;background:linear-gradient(to left,#233654,#5662ac,#cf6688,#ffb250,#fff0a4);margin:10px 0 6px}
+#notice{color:#fac590;white-space:pre-line;overflow-wrap:anywhere}.choice{display:flex;gap:10px;align-items:center;color:#d6dfec;margin:12px 0}.choice input{width:19px;height:19px;flex:none;margin:0}
+details{margin:12px 0}summary{color:#bbc9df;font-size:16px}input[type=search]{position:sticky;top:-2px;z-index:1}#hint{max-width:min(92vw,680px);margin:auto}.brand small{color:#b4bdd0}
+@media(max-height:780px) and (min-width:801px){.intro{padding-top:10px}h1{font-size:34px;margin:0}.eyebrow{display:none}#dock{padding:0}.tools{padding:7px 0 12px}#view{margin:0}main{min-height:562px}.branch{height:63px}#mind{width:min(38%,51vh)}}
+@media(max-width:1060px){.branch{width:183px;padding:0 12px;gap:10px}.branch span{max-width:calc(100% - 43px)}.tools nav button{padding:0 10px}.agents{gap:9px;padding:0 8px}#dock small{display:none}}
+@media(max-width:800px){header{height:64px}.intro{padding-top:15px}.eyebrow{font-size:10px}h1{font-size:33px;line-height:1.24;margin:4px 0}main{height:calc(100svh - 64px);min-height:677px}#map{width:min(100%,550px)}#mind{width:min(60%,29vh);top:48%}#hub{font-size:13px;padding:5px 12px;bottom:17%}.intro p{font-size:13px}#dock{gap:6px;padding:0 9px}#dock button{flex:1;min-width:0;gap:5px;font-size:13px;padding:8px 5px}#dock .cut{max-width:100%}#dock svg{width:16px}#dock small{display:none}
+.branch{width:43%;padding:0 9px;gap:7px;height:55px;border-radius:15px}.branch span{font-size:16px;max-width:calc(100% - 39px)}.branch small{display:block;font-size:12px}.tools{padding:9px 0 max(9px,env(safe-area-inset-bottom));gap:4px;flex-direction:column}.tools nav{display:none}.agents{background:none;border:none;gap:18px;height:40px;font-size:15px}.agents svg{width:22px;height:22px}
+dialog{margin:auto auto 0;width:100%;max-height:92svh;border-radius:24px 24px 0 0}.panel{max-height:91svh}article{padding:16px 15px 28px}.row img{width:56px;height:50px}.wrap .row{padding:10px}.row b{font-size:12px;max-width:64px}.pin{width:38px}.card span{font-size:15px}.row small{font-size:13px}.top{padding:13px 18px}.brand small{font-size:11px}.chip{font-size:14px;padding:6px 10px}}
+@media(max-width:390px){header .primary b{display:none}header .primary{width:38px}.branch{padding:0 6px;gap:5px;height:50px}.branch span{font-size:14px;max-width:calc(100% - 33px)}.branch small{font-size:11px}.branch .badge{width:28px;height:31px}.intro p{font-size:12px}.agents svg{width:19px}.agents{gap:12px}#dock button{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.branch,#mind canvas{animation:none}}
+.wrap h2{flex:1;min-width:0;overflow-wrap:anywhere}.wrap h2+.pin{min-height:42px;max-height:48px}.tools .agents button{padding-inline:3px}@media(max-width:800px){.branch span{direction:rtl}#mind:before,#mind:after{inset:26% -13%}#dock .cut{overflow:visible;font-size:12px}#dock button{padding-inline:2px;gap:3px}}@media(max-width:370px){#dock button svg{display:none}}</style>
 
 </head>
 <body>
 <header>
-<button class="brand" data-home><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmY5NjY5IiBzdHJva2Utd2lkdGg9IjIuMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMjIgOWMwLTctMTEtNi0xMiAxLTUgMS02IDYtNSAxMC01IDQtMyAxMSAxIDEzLTEgNSAzIDkgOCA5IDMgNCA4IDIgOC0zem00IDBjMC03IDExLTYgMTIgMSA1IDEgNiA2IDUgMTAgNSA0IDMgMTEtMSAxMyAxIDUtMyA5LTggOS0zIDQtOCAyLTgtM3pNNiAyMGg2bDUgNnY2bTUtMTMtNy02TTcgMzRsNC00bTE1LTMgNy02di02bS03IDE4aDdsNS01Ii8+PGcgZmlsbD0iI2ZmOTY2OSIgc3Ryb2tlPSJub25lIj48Y2lyY2xlIGN4PSIxNyIgY3k9IjMzIiByPSIyLjUiLz48Y2lyY2xlIGN4PSIxNCIgY3k9IjEyIiByPSIyLjUiLz48Y2lyY2xlIGN4PSIzMyIgY3k9IjE0IiByPSIyLjUiLz48Y2lyY2xlIGN4PSIzOSIgY3k9IjI3IiByPSIyLjUiLz48L2c+PC9zdmc+" alt="" width="43" height="43"><span>إياد بندر السلمي<small>الذاكرة المشتركة</small></span></button>
+<button class="brand" data-page="about"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmY5NjY5IiBzdHJva2Utd2lkdGg9IjIuMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMjIgOWMwLTctMTEtNi0xMiAxLTUgMS02IDYtNSAxMC01IDQtMyAxMSAxIDEzLTEgNSAzIDkgOCA5IDMgNCA4IDIgOC0zem00IDBjMC03IDExLTYgMTIgMSA1IDEgNiA2IDUgMTAgNSA0IDMgMTEtMSAxMyAxIDUtMyA5LTggOS0zIDQtOCAyLTgtM3pNNiAyMGg2bDUgNnY2bTUtMTMtNy02TTcgMzRsNC00bTE1LTMgNy02di02bS03IDE4aDdsNS01Ii8+PGcgZmlsbD0iI2ZmOTY2OSIgc3Ryb2tlPSJub25lIj48Y2lyY2xlIGN4PSIxNyIgY3k9IjMzIiByPSIyLjUiLz48Y2lyY2xlIGN4PSIxNCIgY3k9IjEyIiByPSIyLjUiLz48Y2lyY2xlIGN4PSIzMyIgY3k9IjE0IiByPSIyLjUiLz48Y2lyY2xlIGN4PSIzOSIgY3k9IjI3IiByPSIyLjUiLz48L2c+PC9zdmc+" alt="" width="43" height="43"><span>إياد بندر السلمي<small>الذاكرة المشتركة</small></span></button>
 <button class="search" aria-label="ابحث في الذاكرة" data-search><i data-i="search"></i><span>ابحث في الذاكرة…</span><kbd dir="ltr">Ctrl K</kbd></button>
 <div class="actions"><button class="primary" title="أضف ذكاءً اصطناعيًا خاصًا بك إلى الذاكرة المشتركة" data-join><i data-i="plus"></i><span>أضف ذكاءً اصطناعيًا</span><b>إضافة مساعد</b></button><button class="square" data-private title="فتح فهرسي الخاص" aria-label="فتح فهرسي الخاص"><i data-i="lock"></i></button></div>
 </header>
-<main>
+<main><canvas id="cosmos" aria-hidden="true"></canvas>
 <div class="intro">
 <div class="eyebrow" dir="ltr">EYAD'S MEMORY</div>
 <h1>الذاكرة <em>المشتركة</em></h1>
@@ -113,17 +151,17 @@ article{padding:20px 16px}h2{font-size:23px}.top{padding:12px 16px}.row{padding:
 <div id="view">
 <section id="map" aria-label="خريطة الذاكرة التفاعلية">
 <canvas id="links" aria-hidden="true"></canvas>
-<button id="mind" data-all aria-label="استعرض فهرس الذاكرة بالكامل"><canvas id="brain" width="1000" height="960"></canvas></button>
+<button id="mind" data-brain aria-label="استعرض فهرس الذاكرة بالكامل"><canvas id="brain" width="1000" height="960"></canvas><span id="hub"></span></button>
 <div id="branches"></div>
 </section>
 </div>
-<div class="tools">
-<div class="agents" dir="ltr"><button data-join><svg fill="currentColor" fill-rule="evenodd" height="1em" style="flex:none;line-height:1" viewBox="0 0 24 24" width="1em" xmlns="http://www.w3.org/2000/svg"><title>Claude</title><path d="M4.709 15.955l4.72-2.647.08-.23-.08-.128H9.2l-.79-.048-2.698-.073-2.339-.097-2.266-.122-.571-.121L0 11.784l.055-.352.48-.321.686.06 1.52.103 2.278.158 1.652.097 2.449.255h.389l.055-.157-.134-.098-.103-.097-2.358-1.596-2.552-1.688-1.336-.972-.724-.491-.364-.462-.158-1.008.656-.722.881.06.225.061.893.686 1.908 1.476 2.491 1.833.365.304.145-.103.019-.073-.164-.274-1.355-2.446-1.446-2.49-.644-1.032-.17-.619a2.97 2.97 0 01-.104-.729L6.283.134 6.696 0l.996.134.42.364.62 1.414 1.002 2.229 1.555 3.03.456.898.243.832.091.255h.158V9.01l.128-1.706.237-2.095.23-2.695.08-.76.376-.91.747-.492.584.28.48.685-.067.444-.286 1.851-.559 2.903-.364 1.942h.212l.243-.242.985-1.306 1.652-2.064.73-.82.85-.904.547-.431h1.033l.76 1.129-.34 1.166-1.064 1.347-.881 1.142-1.264 1.7-.79 1.36.073.11.188-.02 2.856-.606 1.543-.28 1.841-.315.833.388.091.395-.328.807-1.969.486-2.309.462-3.439.813-.042.03.049.061 1.549.146.662.036h1.622l3.02.225.79.522.474.638-.079.485-1.215.62-1.64-.389-3.829-.91-1.312-.329h-.182v.11l1.093 1.068 2.006 1.81 2.509 2.33.127.578-.322.455-.34-.049-2.205-1.657-.851-.747-1.926-1.62h-.128v.17l.444.649 2.345 3.521.122 1.08-.17.353-.608.213-.668-.122-1.374-1.925-1.415-2.167-1.143-1.943-.14.08-.674 7.254-.316.37-.729.28-.607-.461-.322-.747.322-1.476.389-1.924.315-1.53.286-1.9.17-.632-.012-.042-.14.018-1.434 1.967-2.18 2.945-1.726 1.845-.414.164-.717-.37.067-.662.401-.589 2.388-3.036 1.44-1.882.93-1.086-.006-.158h-.055L4.132 18.56l-1.13.146-.487-.456.061-.746.231-.243 1.908-1.312-.006.006z"></path></svg>Claude</button><u></u><button data-join><svg fill="currentColor" fill-rule="evenodd" height="1em" style="flex:none;line-height:1" viewBox="0 0 24 24" width="1em" xmlns="http://www.w3.org/2000/svg"><title>OpenAI</title><path d="M9.205 8.658v-2.26c0-.19.072-.333.238-.428l4.543-2.616c.619-.357 1.356-.523 2.117-.523 2.854 0 4.662 2.212 4.662 4.566 0 .167 0 .357-.024.547l-4.71-2.759a.797.797 0 00-.856 0l-5.97 3.473zm10.609 8.8V12.06c0-.333-.143-.57-.429-.737l-5.97-3.473 1.95-1.118a.433.433 0 01.476 0l4.543 2.617c1.309.76 2.189 2.378 2.189 3.948 0 1.808-1.07 3.473-2.76 4.163zM7.802 12.703l-1.95-1.142c-.167-.095-.239-.238-.239-.428V5.899c0-2.545 1.95-4.472 4.591-4.472 1 0 1.927.333 2.712.928L8.23 5.067c-.285.166-.428.404-.428.737v6.898zM12 15.128l-2.795-1.57v-3.33L12 8.658l2.795 1.57v3.33L12 15.128zm1.796 7.23c-1 0-1.927-.332-2.712-.927l4.686-2.712c.285-.166.428-.404.428-.737v-6.898l1.974 1.142c.167.095.238.238.238.428v5.233c0 2.545-1.974 4.472-4.614 4.472zm-5.637-5.303l-4.544-2.617c-1.308-.761-2.188-2.378-2.188-3.948A4.482 4.482 0 014.21 6.327v5.423c0 .333.143.571.428.738l5.947 3.449-1.95 1.118a.432.432 0 01-.476 0zm-.262 3.9c-2.688 0-4.662-2.021-4.662-4.519 0-.19.024-.38.047-.57l4.686 2.71c.286.167.571.167.856 0l5.97-3.448v2.26c0 .19-.07.333-.237.428l-4.543 2.616c-.619.357-1.356.523-2.117.523zm5.899 2.83a5.947 5.947 0 005.827-4.756C22.287 18.339 24 15.84 24 13.296c0-1.665-.713-3.282-1.998-4.448.119-.5.19-.999.19-1.498 0-3.401-2.759-5.947-5.946-5.947-.642 0-1.26.095-1.88.31A5.962 5.962 0 0010.205 0a5.947 5.947 0 00-5.827 4.757C1.713 5.447 0 7.945 0 10.49c0 1.666.713 3.283 1.998 4.448-.119.5-.19 1-.19 1.499 0 3.401 2.759 5.946 5.946 5.946.642 0 1.26-.095 1.88-.309a5.96 5.96 0 004.162 1.713z"></path></svg>ChatGPT <strong>Astra</strong></button></div>
+<div id="dock"></div><div class="tools">
+<div class="agents" dir="ltr"><button data-page="claude"><svg fill="currentColor" fill-rule="evenodd" height="1em" style="flex:none;line-height:1" viewBox="0 0 24 24" width="1em" xmlns="http://www.w3.org/2000/svg"><title>Claude</title><path d="M4.709 15.955l4.72-2.647.08-.23-.08-.128H9.2l-.79-.048-2.698-.073-2.339-.097-2.266-.122-.571-.121L0 11.784l.055-.352.48-.321.686.06 1.52.103 2.278.158 1.652.097 2.449.255h.389l.055-.157-.134-.098-.103-.097-2.358-1.596-2.552-1.688-1.336-.972-.724-.491-.364-.462-.158-1.008.656-.722.881.06.225.061.893.686 1.908 1.476 2.491 1.833.365.304.145-.103.019-.073-.164-.274-1.355-2.446-1.446-2.49-.644-1.032-.17-.619a2.97 2.97 0 01-.104-.729L6.283.134 6.696 0l.996.134.42.364.62 1.414 1.002 2.229 1.555 3.03.456.898.243.832.091.255h.158V9.01l.128-1.706.237-2.095.23-2.695.08-.76.376-.91.747-.492.584.28.48.685-.067.444-.286 1.851-.559 2.903-.364 1.942h.212l.243-.242.985-1.306 1.652-2.064.73-.82.85-.904.547-.431h1.033l.76 1.129-.34 1.166-1.064 1.347-.881 1.142-1.264 1.7-.79 1.36.073.11.188-.02 2.856-.606 1.543-.28 1.841-.315.833.388.091.395-.328.807-1.969.486-2.309.462-3.439.813-.042.03.049.061 1.549.146.662.036h1.622l3.02.225.79.522.474.638-.079.485-1.215.62-1.64-.389-3.829-.91-1.312-.329h-.182v.11l1.093 1.068 2.006 1.81 2.509 2.33.127.578-.322.455-.34-.049-2.205-1.657-.851-.747-1.926-1.62h-.128v.17l.444.649 2.345 3.521.122 1.08-.17.353-.608.213-.668-.122-1.374-1.925-1.415-2.167-1.143-1.943-.14.08-.674 7.254-.316.37-.729.28-.607-.461-.322-.747.322-1.476.389-1.924.315-1.53.286-1.9.17-.632-.012-.042-.14.018-1.434 1.967-2.18 2.945-1.726 1.845-.414.164-.717-.37.067-.662.401-.589 2.388-3.036 1.44-1.882.93-1.086-.006-.158h-.055L4.132 18.56l-1.13.146-.487-.456.061-.746.231-.243 1.908-1.312-.006.006z"></path></svg>Claude</button><u></u><button data-page="astra"><svg fill="currentColor" fill-rule="evenodd" height="1em" style="flex:none;line-height:1" viewBox="0 0 24 24" width="1em" xmlns="http://www.w3.org/2000/svg"><title>OpenAI</title><path d="M9.205 8.658v-2.26c0-.19.072-.333.238-.428l4.543-2.616c.619-.357 1.356-.523 2.117-.523 2.854 0 4.662 2.212 4.662 4.566 0 .167 0 .357-.024.547l-4.71-2.759a.797.797 0 00-.856 0l-5.97 3.473zm10.609 8.8V12.06c0-.333-.143-.57-.429-.737l-5.97-3.473 1.95-1.118a.433.433 0 01.476 0l4.543 2.617c1.309.76 2.189 2.378 2.189 3.948 0 1.808-1.07 3.473-2.76 4.163zM7.802 12.703l-1.95-1.142c-.167-.095-.239-.238-.239-.428V5.899c0-2.545 1.95-4.472 4.591-4.472 1 0 1.927.333 2.712.928L8.23 5.067c-.285.166-.428.404-.428.737v6.898zM12 15.128l-2.795-1.57v-3.33L12 8.658l2.795 1.57v3.33L12 15.128zm1.796 7.23c-1 0-1.927-.332-2.712-.927l4.686-2.712c.285-.166.428-.404.428-.737v-6.898l1.974 1.142c.167.095.238.238.238.428v5.233c0 2.545-1.974 4.472-4.614 4.472zm-5.637-5.303l-4.544-2.617c-1.308-.761-2.188-2.378-2.188-3.948A4.482 4.482 0 014.21 6.327v5.423c0 .333.143.571.428.738l5.947 3.449-1.95 1.118a.432.432 0 01-.476 0zm-.262 3.9c-2.688 0-4.662-2.021-4.662-4.519 0-.19.024-.38.047-.57l4.686 2.71c.286.167.571.167.856 0l5.97-3.448v2.26c0 .19-.07.333-.237.428l-4.543 2.616c-.619.357-1.356.523-2.117.523zm5.899 2.83a5.947 5.947 0 005.827-4.756C22.287 18.339 24 15.84 24 13.296c0-1.665-.713-3.282-1.998-4.448.119-.5.19-.999.19-1.498 0-3.401-2.759-5.947-5.946-5.947-.642 0-1.26.095-1.88.31A5.962 5.962 0 0010.205 0a5.947 5.947 0 00-5.827 4.757C1.713 5.447 0 7.945 0 10.49c0 1.666.713 3.283 1.998 4.448-.119.5-.19 1-.19 1.499 0 3.401 2.759 5.946 5.946 5.946.642 0 1.26-.095 1.88-.309a5.96 5.96 0 004.162 1.713z"></path></svg>ChatGPT <strong>Astra</strong></button></div>
 <nav><button class="active" data-home><i data-i="net"></i>الخريطة</button><button data-all><i data-i="list"></i>الفهرس</button></nav>
 <div class="scale"><button data-zoom="-1" aria-label="تصغير"><i data-i="minus"></i></button><button data-zoom="0" aria-label="الحجم الأصلي" id="pct">100%</button><button data-zoom="1" aria-label="تكبير"><i data-i="plus"></i></button><u></u><button data-fit aria-label="إعادة توسيط الخريطة" title="توسيط الخريطة"><i data-i="fit"></i></button></div>
 </div>
 </main>
-<dialog aria-labelledby="caption"><section class="panel"><div class="top"><div id="crumb"></div><button data-close class="square" aria-label="إغلاق"><i data-i="close"></i></button></div><article></article></section></dialog>
+<dialog aria-label="محتوى الذاكرة"><section class="panel"><div class="top"><div id="crumb"></div><button data-close class="square" aria-label="إغلاق"><i data-i="close"></i></button></div><article></article></section></dialog>
 <div id="toast" role="status"></div>
 <section id="assist" hidden><h2>أضف ذكاءً اصطناعيًا خاصًا بك إلى الذاكرة المشتركة</h2>
 <p>أرسل دليل الربط لمساعدك، ثم فعّل له الوصول إلى مستودع الذاكرة الخاص عبر حساب GitHub. يقدر المساعد المخوّل يقرأ التعليمات ويسجّل نفسه عند طلبك إذا كانت عنده صلاحية الكتابة.</p>
@@ -224,7 +262,7 @@ for(let k=0;k<85;k++){let [x,y]=curve(p,rng());let v=(rng()-.5)*48;dot(c,x+v*rng
 }
 cancelAnimationFrame(anim);let last=-1e3;
 function draw(time){
-if(!reduce)anim=requestAnimationFrame(draw);if(time-last<50||document.hidden||$('dialog').open)return;last=time;
+if(!reduce)anim=requestAnimationFrame(draw);if(time>0&&(time-last<50||document.hidden||$('dialog').open))return;last=time;
 ctx.clearRect(0,0,w,h);ctx.drawImage(base,0,0,w,h);
 paths.forEach((p,i)=>{if(hover===i){line(ctx,p.path,p.c,2.6);line(ctx,p.path,p.c+'26',10)}
 let t=(time*.00025+p.off)%1,[x,y]=curve(p,t);light(ctx,x,y,10,p.c+'94');dot(ctx,x,y,1.8,'#fff2df')})}
@@ -278,9 +316,6 @@ const featured=[
 ];
 const special={log:'سجل التحديثات.md',index:'فهرس.md',cloud:dirs[6]+'/فهرس الملفات السحابية.md',assistants:'00-ربط-المساعدين.md',figma:dirs[8]+'/فهرس العروض وملفات Figma.md','ideas-note':dirs[10]+'/أفكار ومشاريع مستقبلية.md',rules:dirs[4]+'/قواعد التحليل التخطيطي.md'};
 let panel=$('dialog'),article=$('article'),catalog=[],local=new Map(),info={},scale=1,tx=0,ty=0,drag=null,prev='',toastTimer;
-const node=(g,i)=>'<button class="branch" style="--hue:'+g[4]+';animation-delay:'+i*.045+'s" data-page="'+g[0]+'"><i class="badge">'+icon(g[3])+'</i><span>'+g[1]+'<small>'+g[2]+'</small></span></button>';
-$('#branches').innerHTML=groups.map(node).join('');
-document.querySelectorAll('.branch').forEach((e,i)=>{e.onmouseenter=e.onfocus=()=>hover=i;e.onmouseleave=e.onblur=()=>hover=-1});
 function row(page,t,desc='',ico='file',tag=''){
 return '<button class="row" data-page="'+esc(page)+'"><i>'+icon(ico)+'</i><span>'+esc(t)+(desc?'<small>'+esc(desc)+'</small>':'')+'</span><b>'+esc(tag)+'</b></button>'}
 function link(url,t,sub='',tag='',ico='link'){
@@ -293,12 +328,6 @@ const folderName=d=>dirs[d]?.slice(3).replaceAll('-',' ')||'الذاكرة';
 const clean=s=>s.toLowerCase().normalize('NFKD').replace(/[\u064b-\u065fـ]/g,'').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[^a-z0-9\u0621-\u064a]/g,'');
 const isUni=n=>/URP|جامعة|مرسم|مقرر|استوديو|تطوير الأراضي|تدريب|زيارة|مؤتمر|P(01|10|11|13|16|22|23|24|25|26|29|35|40|41|42|44|45|46|47|53|57|60)\b/i.test(n);
 const forGroup=g=>catalog.filter(n=>g[0]==='university'?isUni(n.path):g[5].includes(n.dir));
-const entry=n=>row('n'+n.num,n.title,folderName(n.dir),'file',n.tag);
-function results(q){
-let s=clean(q),match=t=>clean(t).includes(s),r=groups.filter(g=>match(g[1]+g[2])).map(g=>row(g[0],g[1],g[2],g[3])).join('');
-r+=featured.filter(f=>match(f[1]+f[2]+f[5])).map(feature).join('');
-r+=catalog.filter(n=>match(n.path)||match(n.title+folderName(n.dir))).map(entry).join('');
-return r||'<p>ما لقينا نتيجة. جرّب اسم المقرر أو رقم المشروع.</p>'+(catalog.length?'':row('private','ابحث في فهرسي الخاص','افتح فهرس الذاكرة الكامل','lock'))}
 function ingest(obj){
 if(!obj||!Array.isArray(obj.names)||obj.names.length>5000)throw Error();
 info=obj;catalog=[...new Set(obj.names)].filter(n=>typeof n==='string'&&n.length<400&&!n.includes('..')&&n.endsWith('.md')&&dirs.includes(n.split('/')[0])).sort().map((path,num)=>{
@@ -308,42 +337,251 @@ if(!catalog.length)throw Error();
 $('#hint').textContent='فهرسي الخاص  ·  '+catalog.length+' ملاحظة  ·  '+(local.size?'من الجهاز':'نسخة '+String(info.date).slice(0,10));
 $('.actions .square').style.color='#77dfc3';
 }
-function reset(){catalog=[];local.clear();info={};$('#hint').textContent='اختر فرعًا لاستكشاف المشاريع والملفات المرتبطة به';$('.actions .square').style.color='';home()}
-async function noteView(n){
-let file=local.get(n.path),res=heading(n.title,'file')+noteLink(n.path,'افتح الملاحظة في GitHub');
-if(n.tag==='P16')res+=row('jamiah','ملفات حي الجامعة','اللوحات والعرض والمخطط','cap');
-if(n.tag==='P25')res+=row('ksu','ملتقى الجادة','العرض والبوستر','cap');
-let siblings=catalog.filter(m=>m!==n&&n.tag&&m.tag&&m.tag.replace(/b$/,'')===n.tag.replace(/b$/,''));
-if(siblings.length)res+='<h3>ملفات مرتبطة بالمشروع</h3>'+siblings.map(entry).join('');
-if(!file)return res+'<p>للقراءة داخل الخريطة، اختر مجلد الذاكرة من جهازك.</p>'+act('local','اختيار المجلد','folder');
-if(file.size>2000000)return res+'<p>الملف كبير للمعاينة. افتحه في GitHub.</p>';
-let src=await file.text(),refs=[...src.matchAll(/\[\[([^\]|#]+)/g)].map(m=>m[1].split('/').pop()),related=catalog.filter(x=>x!==n&&refs.includes(x.path.split('/').pop().slice(0,-3)));
-let urls=[...src.matchAll(/\[([^\]\n]{1,120})\]\((https:\/\/[^\s)]+)\)/g)].slice(0,40);
-if(urls.length)res+=urls.map(m=>link(m[2],m[1])).join('');
-if(related.length)res+='<h3>ملاحظات مرتبطة</h3>'+related.map(entry).join('');
-return res+'<pre dir="auto">'+esc(src.replace(/^---[\s\S]*?\n---/,'').trim())+'</pre>'}
-let active='',epoch=0,query='';
-function go(page){if(page===active&&panel.open)return;location.hash=page}
-function home(){if(location.hash)history.pushState(null,'',location.pathname+location.search);show('')}
+
+const coreBooks=[["معايير تعليم التخطيط PAB","https://www.planningaccreditationboard.org/wp-content/uploads/2025/11/Amended2022Standards.pdf"],["أخلاقيات AICP","https://www.planning.org/ethics/ethicscode/"],["منهج التحضر العالمي UN DESA","https://population.un.org/wup/assets/Publications/undesa_pd_2025_wup2025_methodological_report.pdf"],["البنك الدولي · قيمة الأرض حول النقل","https://www.worldbank.org/en/topic/urbandevelopment/publication/financing-transit-oriented-development-with-land-values"],["البنك الدولي · مدن تنافسية ووظائف","https://documents.worldbank.org/en/publication/documents-reports/documentdetail/902411467990995484"],["البنك الدولي · منهج 3V حول المحطات","https://www.worldbank.org/en/topic/transport/publication/transforming-the-urban-space-through-transit-oriented-development-the-3v-approach"],["UNCTAD · النقل البحري 2025","https://unctad.org/system/files/official-document/rmt2025_en.pdf"],["الدليل الأوروبي للوجستيات الحضرية","https://urban-mobility-observatory.transport.ec.europa.eu/system/files/2023-11/sustainable_urban_logistics_planning.pdf"],["البنك الدولي · التصميم الشامل","https://www.worldbank.org/en/topic/urbandevelopment/publication/handbook-for-gender-inclusive-urban-planning-and-design"],["SDG 11.2.1 · إطار تعريف الوصول","https://unstats.un.org/sdgs/metadata/files/Metadata-11-02-01.pdf"],["البنك الدولي · إدارة النفايات","https://www.worldbank.org/en/publication/what-a-waste"],["ITDP · معيار TOD","https://itdp.org/wp-content/uploads/2017/06/TOD_Standard_EN.pdf"],["البنك الدولي · إدارة المياه الحضرية المتكاملة","https://www.worldbank.org/en/topic/water/publication/a-national-framework-for-integrated-urban-water-management-in-indonesia"],["البنك الدولي · دليل الشراكة","https://ppp.worldbank.org/library/ppp-reference-guide-3-0-full-version"],["الأمم المتحدة · إتاحة الفضاء العام SDG 11.7.1","https://unstats.un.org/sdgs/metadata/files/Metadata-11-07-01.pdf"],["USGS · مصطلحات الارتفاع","https://www.usgs.gov/publications/digital-elevation-models-terminology-and-definitions"],["البنك الدولي · Urbanization Reviews","https://www.worldbank.org/en/topic/urbandevelopment/publication/urbanization-reviews"],["NACTO · الشوارع والتقاطعات","https://nacto.org/publication/urban-street-design-guide/"],["OpenStreetMap · شروط الاستخدام","https://www.openstreetmap.org/copyright"],["QGIS · مصمم نماذج المعالجة","https://docs.qgis.org/latest/en/docs/user_manual/processing/modeler.html"],["Cartography. • Kenneth Field","https://www.esri.com/en-us/esri-press/browse/cartography-the-definitive-guide-to-making-maps"],["Designing Better Maps • Cynthia Brewer","https://www.esri.com/en-us/esri-press/browse/designing-better-maps-a-guide-for-gis-users"],["QGIS Training Manual • QGIS / Linfiniti","https://docs.qgis.org/latest/en/docs/training_manual/map_composer/index.html"],["International Guidelines on Urban and Territorial Planning • UN-Habitat","https://unhabitat.org/knowledge/publications/international-guidelines-on-urban-and-territorial-planning"],["Urban Planning for City Leaders • UN-Habitat","https://unhabitat.org/knowledge/publications/urban-planning-for-city-leaders"],["Jeddah City Profile • UN-Habitat / Future Saudi Cities","https://unhabitat.org/knowledge/publications/jeddah-city-profile"],["City-wide Public Space Assessment Toolkit • UN-Habitat","https://unhabitat.org/knowledge/publications/city-wide-public-space-assessment-toolkit-a-guide-to-community-led-digital-inventory-and-assessment"],["كود الطرق السعودي SHC 301 • الهيئة العامة للطرق","https://shc.rga.gov.sa/content/dam/roadcodes/assets/road-code-library/301%20EN.pdf#page=6"],["هندسة المرور SHC 601 • بوابة استطلاع","https://istitlaa.ncc.gov.sa/ar/transportation/mot/saudihighwaycode/Documents/%D9%87%D9%86%D8%AF%D8%B3%D8%A9%20%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%B1%20601.pdf#page=3"],["Urban Bikeway Design Guide • NACTO","https://nacto.org/publication/urban-bikeway-design-guide/"],["Design Manual • WSDOT، الفصل 1360","https://wsdot.wa.gov/publications/manuals/fulltext/M22-01/M22-01.16Complete.pdf#page=888"],["TOD Standard • ITDP","https://tod.itdp.org/tod-standard.html"],["Assessing transport connectivity in London • TfL","https://content.tfl.gov.uk/connectivity-assessment-guide.pdf"],["Hillshade function • Esri","https://pro.arcgis.com/en/pro-app/latest/help/analysis/raster-functions/hillshade-function.htm"],["Service area analysis layer • Esri","https://pro.arcgis.com/en/pro-app/latest/help/analysis/networks/service-area-analysis-layer.htm"]],community=[{"id":"cartography-geoviz","title":"cartography-geoviz","url":"https://github.com/muend/geoai-skills/tree/19937ce14c7d60d764732cc2688c6a3dd92f6d0e/skills/cartography-geoviz"},{"id":"geo-data-engineering","title":"geo-data-engineering","url":"https://github.com/muend/geoai-skills/tree/19937ce14c7d60d764732cc2688c6a3dd92f6d0e/skills/geo-data-engineering"},{"id":"network-accessibility-analysis","title":"network-accessibility-analysis","url":"https://github.com/muend/geoai-skills/tree/19937ce14c7d60d764732cc2688c6a3dd92f6d0e/skills/network-accessibility-analysis"},{"id":"terrain-hydrology","title":"terrain-hydrology","url":"https://github.com/muend/geoai-skills/tree/19937ce14c7d60d764732cc2688c6a3dd92f6d0e/skills/terrain-hydrology"},{"id":"spatial-statistics","title":"spatial-statistics","url":"https://github.com/muend/geoai-skills/tree/19937ce14c7d60d764732cc2688c6a3dd92f6d0e/skills/spatial-statistics"}];
+
+Object.assign(icons,{
+star:'<path d="m12 2 3 6.6 7 .8-5.2 5 1.4 7L12 18l-6.2 3.4 1.4-7L2 9.4l7-.8z"/>',
+pdf:'<path d="M5 2h9l5 5v15H5zM14 2v6h5"/><path stroke="#ff998e" d="M8 17q6-12 4-5t4 3H9"/>',
+recent:'<path d="M3 11a9 9 0 1 1 2 7M3 4v7h6m3-4v6l4 2"/>',
+image:'<rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m4 17 4-4 3 3 5-6 5 6"/>',
+db:'<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/>',
+download:'<path d="M12 2v13m-5-5 5 5 5-5M4 16v5h16v-5"/>',
+git:'<circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M6 8v8m12-7q0 6-12 6"/>',
+spark:'<path d="m10 3 2.6 6.5L19 12l-6.4 2.5L10 21l-2.4-6.5L1 12l6.6-2.5zM19 2v6m-3-3h6"/>',
+target:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>'
+});
+const Q=s=>[...document.querySelectorAll(s)];
+let db={},log=[],allFiles=[],books=[],skills=[],sel='',active='',query='',stack=[],viewId=0,token='',synced='',probe=0,isBusy=false,filter='',localText={},hashSet='',dateFormat=new Intl.DateTimeFormat('ar-SA-u-ca-gregory-nu-latn',{dateStyle:'medium',timeStyle:'short'});
+const tidy=s=>s.replace(/^\s*[-#*]+\s*/,'').replace(/[*_\x60]/g,' ').replace(/\[([^\]]+)\]\([^)]+\)/g,'$1').replace(/\[\[|\]\]/g,'').replace(/\s+/g,' ').trim();
+const imgval=v=>typeof v==='string'&&/^data:image\/(png|jpeg|webp);base64,[a-zA-Z0-9+/=]+$/.test(v)?v:'';
+const digest=s=>{let h=2166136261;for(let a of s)h=Math.imul(h^a.charCodeAt(0),16777619);return (h>>>0).toString(36)};
+const readOpt=(k,d)=>{try{return JSON.parse(localStorage.getItem('EM3'+k))??d}catch{return d}};
+const saveOpt=(k,d)=>{try{localStorage.setItem('EM3'+k,JSON.stringify(d))}catch{alert('التخزين المحلي غير متاح. سيبقى الاختيار لهذه الجلسة.')}};
+let pins=readOpt('pins',[]),chosen=readOpt('current','');
+function dbStore(op,data){return new Promise((yes,no)=>{let r=indexedDB.open('eyad-local-v3',1);r.onupgradeneeded=()=>r.result.createObjectStore('user');r.onerror=()=>no(Error());r.onsuccess=()=>{let conn=r.result,tx=conn.transaction('user',op==='get'?'readonly':'readwrite'),table=tx.objectStore('user'),req=op==='put'?table.put(data,1):op==='clear'?table.clear():table.get(1);tx.oncomplete=()=>{conn.close();yes(req.result)};tx.onabort=()=>no(Error())}})}
+const enc=encodeURIComponent;
+const urlok=s=>{try{let u=new URL(s);return u.protocol==='https:'&&!u.username&&!u.password}catch{return false}};
+const proj=n=>n&&n.dir===5&&!!n.tag, bytag=t=>catalog.find(n=>n.tag===t&&!n.path.includes('مرفق'))||catalog.find(n=>n.tag===t);
+const pageOf=n=>'note-'+digest(n.path),docOf=f=>'file-'+digest(f.url),bkOf=b=>'ref-'+digest(b[1]),skillOf=f=>'sk-'+digest(f.id);
+const parseLinks=s=>[...s.matchAll(/\[([^\[\]\n]{1,145})\]\((https:\/\/[^\s)]+)\)/gi)].map(m=>[m[1],m[2]]).filter(b=>urlok(b[1]));
+const uniq=(ar,key)=>[...new Map(ar.map(x=>[key(x),x])).values()];
+const current=()=>catalog.find(n=>proj(n)&&pageOf(n)===chosen)||bytag(log.find(l=>bytag(l.tag))?.tag)||null;
+const bookPDF=b=>/\.pdf\b/i.test(b[1]),isPDF=f=>/\.pdf$/i.test(f.name),isGIS=f=>/\.(ppkx|mpkx|gpkg|tif|geojson)$|gis|shapefile|الاستعمالات|التوسع_الوظيفي|parks|رياضية|population|المركز.*zip|commercial|2045.*(zip|xlsx)|employment|المرور/i.test(f.name)&&!isPDF(f)&&!f.name.endsWith('.docx');
+const skillNames={'cartography-geoviz':'تصميم الخرائط','geo-data-engineering':'هندسة البيانات المكانية','network-accessibility-analysis':'تحليل الوصول بالشبكات','terrain-hydrology':'التضاريس والهيدرولوجيا','spatial-statistics':'الإحصاء المكاني'};
+function rebuild(){
+ log=String(db.log||'').split('\n').map(l=>l.match(/^- (\d{4}-\d{2}-\d{2})\s*·\s*([^·]+?)\s*·\s*(.+)$/)).filter(Boolean).map(m=>({date:m[1],author:m[2],who:/claude|كل[او]+د/i.test(m[2])?'claude':/gpt|codex|astra|كودكس/i.test(m[2])?'astra':'other',tag:m[3].match(/EYAD-(P\d+\w?)/i)?.[1],title:tidy(m[3].split(/·\s*\[\[/)[0])}));
+ let names=livePaths.length?livePaths:Object.keys(localText);if(names.length){ingest({names,date:'المحفوظة'});info.figma=Object.entries(localText).find(([p])=>p.includes('EYAD-P16 '))?.[1].match(/https:\/\/www\.figma\.com\/design\/[A-Za-z0-9]+\//)?.[0]}
+ books=uniq([...coreBooks,...Object.entries(localText).filter(([k])=>k.startsWith('07-')).flatMap(([,v])=>parseLinks(v))],x=>x[1]).sort((a,b)=>bookPDF(b)-bookPDF(a));
+ skills=uniq([...community,...(db.skills||[])],s=>s.id);
+ allFiles=(db.files||[]).filter(f=>/^https:\/\/chatgpt\.com\/library\?file_id=libfile[_-][a-z0-9]+&account_id=personal$/i.test(f.url));
+
+ $('.actions .square').style.color=token?'#60edc8':catalog.length?'#ffb780':'';
+ $('.brand small').textContent=token?'متصل للقراءة':catalog.length?'فهرسي الخاص':'الذاكرة المشتركة';
+ network(sel)
+}
+function applyPack(p){if(p?.kind!=='eyad.v3'||!p.notes||!Object.keys(p.notes).some(k=>k.startsWith('05-'))||Object.values(p.notes).some(v=>typeof v!=='string')||![p.files,p.skills,p.grid].every(Array.isArray))throw Error('الحزمة غير مطابقة');db=p;localText={...p.notes};rebuild()}
+const chip=(page,t,ic='file',on=false)=>'<button class="chip '+(on?'on':'')+'" data-page="'+esc(page)+'">'+icon(ic)+esc(t)+'</button>';
+const pin=id=>'<button class="pin '+(pins.includes(id)?'on':'')+'" data-pin="'+esc(id)+'" aria-label="'+(pins.includes(id)?'إلغاء التثبيت':'تثبيت')+'" aria-pressed="'+pins.includes(id)+'">'+icon('star')+'</button>';
+const wrap=(id,html)=>'<div class="wrap">'+html+pin(id)+'</div>';
+const head=(t,i,id)=>'<div class="wrap">'+heading(t,i)+(id?pin(id):'')+'</div>';
+const entry=n=>wrap(pageOf(n),row(pageOf(n),n.title,proj(n)?n===current()?'المشروع الحالي':(log.find(l=>l.tag===n.tag)?.date||'بطاقة المشروع'):folderName(n.dir),proj(n)?n===current()?'target':'folder':'file',n.tag));
+const sizeText=n=>n>1048576?(n/1048576).toFixed(1)+' MB':Math.ceil(n/1024)+' KB';
+function fileRow(f){return wrap(docOf(f),row(docOf(f),f.name.replaceAll('_',' '),sizeText(f.size)+(f.tag?' · '+f.tag:''),isPDF(f)?'pdf':isGIS(f)?'db':'file',f.name.split('.').pop().toUpperCase()))}
+const bookRow=b=>wrap(bkOf(b),row(bkOf(b),b[0],new URL(b[1]).hostname,bookPDF(b)?'pdf':'book',bookPDF(b)?'PDF':''));
+const skillRow=s=>wrap(skillOf(s),row(skillOf(s),skillNames[s.id]||s.title,s.id,s.url?'git':'layers',s.url?'GitHub':'محلية'));
+function ordered(items,fn,id){return [...items].sort((a,b)=>Number(pins.includes(id(b)))-Number(pins.includes(id(a)))).map(fn).join('')}
+const notes=a=>ordered(a,entry,pageOf),docs=a=>ordered(a,fileRow,docOf),reading=a=>ordered(a,bookRow,bkOf);
+const privatePrompt=()=>row('private','افتح ذاكرتي الخاصة','استورد فهرسك أو اربط GitHub للقراءة','lock');
+const empty=(s='لا توجد عناصر في هذا القسم حتى الآن.')=>'<p>'+s+'</p>';
+const guide=()=>'<div class="bar">'+chip('private','مصادر الذاكرة','lock')+chip('pins','المثبّت','star')+chip('search','بحث','search')+'</div>';
+function activity(a){return a.map(l=>{let n=bytag(l.tag),f=l.author+' · '+l.date;return n?row(pageOf(n),l.title,f,'recent',l.tag):'<div class="metadata">'+esc(l.title)+'<small>'+esc(f)+'</small></div>'}).join('')}
+const pubProjects=[['jamiah','حي الجامعة','اللوحات والعرض','cap'],['ksu','ملتقى الجادة','أنسنة الحرم','layers'],['frames','City Frames','أعمال التخطيط','pen']];
+const galTitles={'cbd':'المركز الوظيفي • جدة','jeddah-relief.jpg':'تضاريس شرق جدة','qgis-aspect.png':'اتجاه الانحدار','qgis-hillshade.png':'الظل التضاريسي','qgis-hypsometry.png':'الارتفاعات','qgis-landuse.png':'استعمالات الأراضي','qgis-layout.png':'إخراج الخريطة','qgis-service-area.png':'نطاق الخدمة','qgis-shortest.png':'أقصر مسار','qgis-slope.png':'درجة الانحدار','qgis-suitability.png':'الملاءمة المكانية'};
+function previews(mode='all'){
+ let a=[['jamiah','حي الجامعة',pub+'city-frames/assets/posters.jpg'],['ksu','ملتقى الجادة',pub+'ksu-humanization/assets/slides/01.jpg']];
+ let b=['cbd',...Object.keys(galTitles).filter(k=>k!=='cbd')].filter(k=>imgval(db.gallery?.[k])).map(k=>['pic-'+k,galTitles[k],db.gallery[k]]);
+ let rows=mode==='gallery'?b:mode==='cover'?[...b.slice(0,2),...a]:a;
+ return rows.length?'<div class="cards">'+rows.map(([id,t,u])=>'<button class="card" data-page="'+id+'"><img loading="lazy" alt="" src="'+esc(u)+'"><span>'+esc(t)+'</span></button>').join('')+'</div>':''
+}
+const ext=(a,t,d,i)=>[a,t,d,i];
+function network(key=''){
+ if(!groups.some(g=>g[0]===key)&&key!=='brain')key='';sel=key;let g=groups.find(x=>x[0]===key),nodes=groups.map(x=>['graph-'+x[0],...x.slice(1,5)]),last=current(),lists={
+projects:[['projects','كل المشاريع','البطاقات والملفات','folder'],['current','المشروع الحالي',last?.title||'اختر مشروعًا','target'],['pins','المثبّت','مشاريعي المحفوظة','star'],['past','مشاريع سابقة','حسب آخر نشاط','recent'],['pdf','ملفات PDF','العروض والتقارير','pdf'],['gallery','معرض الصور','معاينات المشاريع','image'],['claude','Claude','المشاريع والمهام','spark'],['astra','ChatGPT Astra','المشاريع والمهام','spark']],
+gis:[['gis','بيانات GIS','الملفات والحزم','db'],['heat','المركز الوظيفي','خلايا التحليل','map'],['gis-plan','جدة 2045','الخدمات والمشاريع','layers'],['gis-cbd','المركز والمرور','خرائط وطبقات','map'],['gallery','معاينة الخرائط','الصور والتضاريس','image'],['gis-source','مصادر البيانات','الجرد والسحابة','book'],['gis-poi','الأنشطة التجارية','المنشآت والتوظيف','folder'],['pins','المثبّت','الوصول السريع','star']],
+skills:[['skills','جميع المهارات','المصادر والأدلة','layers'],['github','مهارات GitHub','المصدر الأصلي','git'],['personal','مهارات محلية','حزمة الاستوديو','folder'],['methods','المنهجيات','ملاحظاتي','book'],['claude','Claude','سجل العمل','spark'],['astra','ChatGPT Astra','سجل العمل','spark'],['join','إضافة مساعد','دليل الربط','plus'],['pins','المثبّت','مهارات مختارة','star']],
+research:[['research','كل المراجع','الكتب والأدلة','book'],['bookpdf','قراءة PDF','النسخ المباشرة','pdf'],['books','الكتب والأبحاث','مواقع النشر','link'],['pins','المثبّت','مصادري المختارة','star'],['refnotes','ملاحظات البحث','الأطالس والقراءات','file'],['planning','أسس التخطيط','الأرقام والقواعد','layers'],['pdf','ملفاتي PDF','ملفات المشاريع','pdf'],['search','البحث','عنوان أو كلمة','search']],
+university:[...pubProjects,['university','جميع المقررات','مشاريع الجامعة','book'],['pdf','العروض والتقارير','ملفات PDF','pdf'],['current','المشروع الحالي',last?.title||'فتح البطاقة','target'],['research','كتب ومراجع','القراءة المباشرة','book'],['gis','بيانات GIS','الحزم والخرائط','map']],
+about:[['about','ملفي الشخصي','بيانات ومعلومات','user'],['prefs','تفضيلاتي','العمل والإخراج','star'],['numbers','أرقامي','المشاريع والمهام','layers'],['pins','المثبّت','الوصول السريع','star'],['private','ربط الذاكرة','الاستيراد والمزامنة','lock'],['recent','آخر المهام','السجل المشترك','recent'],['claude','Claude','سجل العمل','spark'],['astra','ChatGPT Astra','سجل العمل','spark']],
+design:[['design','التصميم','الهوية والأسلوب','pen'],['gallery','معرض الصور','نماذج الأعمال','image'],['pdf','ملفات PDF','أعمال ومشاريع','pdf'],['figures','تصاميم Figma','الملفات والإطارات','layers'],...pubProjects,['skills','مهارات التصميم','أدوات ومنهجيات','spark']],
+ideas:[['ideas','كل الأفكار','المشاريع المستقبلية','ideas'],['recent','آخر المهام','سجل المساعدين','recent'],['current','المشروع الحالي',last?.title||'فتح البطاقة','target'],['pins','المثبّت','عناصري المختارة','star'],['claude','Claude','مهام ومشاريع','spark'],['astra','ChatGPT Astra','مهام ومشاريع','spark'],['search','البحث','كل الذاكرة','search'],['join','إضافة مساعد','دليل الانضمام','plus']]
+ };
+ if(g)nodes=lists[key];else if(key==='brain')nodes=[['recent','آخر المهام','السجل المشترك','recent'],['current','المشروع الحالي',last?.title||'فتح البطاقة','target'],['pins','المثبّت','الوصول السريع','star'],['private','ذاكرتي','مصادر ومزامنة','lock'],['claude','Claude','المهام والمشاريع','spark'],['astra','ChatGPT Astra','المهام والمشاريع','spark'],['all','الفهرس','الملفات والمراجع','list'],['search','بحث','ابحث في الذاكرة','search']];
+ $('#branches').innerHTML=nodes.map(([id,t,d,i,color],j)=>'<button class="branch" style="--hue:'+(color||groups[j][4])+';--shift:'+(j<4?'-':'')+'48px;animation-delay:'+(j%4)*.045+'s" data-page="'+esc(id)+'"><i class="badge">'+icon(i)+'</i><span><strong>'+esc(t)+'</strong><small>'+esc(d)+'</small></span></button>').join('');
+ Q('.branch').forEach((e,i)=>{e.onmouseenter=e.onfocus=()=>hover=i;e.onblur=e.onmouseleave=()=>hover=-1});
+ $('#hub').textContent=key?'العودة للذاكرة':'';
+ $('#mind').setAttribute('aria-label',key?'العودة للذاكرة':'افتح اختصارات الذاكرة');
+ $('h1').innerHTML=g?esc(g[1]):key?'الوصول <em>السريع</em>':'الذاكرة <em>المشتركة</em>';
+ $('#hint').textContent=key?'اضغط على العقل للعودة إلى الخريطة الرئيسية':token?'آخر مزامنة · '+synced:catalog.length?'فهرسي الخاص · '+catalog.length+' ملاحظة · '+log.length+' تحديثًا':'استكشف الفروع أو اضغط على العقل للوصول السريع';
+ $('#dock').innerHTML=[['recent','آخر المهام','recent',log[0]?.author],['current','المشروع الحالي','target',last?.tag],['pins','المثبّت','star',pins.length||''],['private','ذاكرتي','lock',token?'متصل':'']].map(([k,t,i,a])=>'<button data-page="'+k+'">'+icon(i)+'<span class="cut">'+t+'</span>'+(a?'<small>'+esc(a)+'</small>':'')+'</button>').join('');
+ if(!reduce)$('#brain').animate([{transform:'scale(.83) rotate(-6deg)',opacity:.68},{transform:'scale(1) rotate(0deg)',opacity:1}],{duration:580,easing:'ease-out'});
+ hover=-1;zoom();wires();cosmos()
+}
+function cosmos(){
+ let el=$('#cosmos'),c=el.getContext('2d'),w=el.clientWidth,h=el.clientHeight,r=Math.min(2,devicePixelRatio),rng=prng(219),a=el.getBoundingClientRect(),b=$('#mind').getBoundingClientRect();
+ el.width=w*r;el.height=h*r;c.scale(r,r);c.translate(b.x+b.width/2-a.x,b.y+b.height/2-a.y);c.rotate(-.37);
+ c.globalCompositeOperation='lighter';
+ for(let i=0;i<1650;i++){let x=(rng()-.5)*w*1.6,y=(rng()-.5)*h*1.6;dot(c,x,y,rng()**5*1.25+.18,'rgba(190,208,255,'+(rng()*.6+.06)+')');if(i%65===0)light(c,x,y,6,'#879ff05f')}
+ let R=Math.max(b.width*1.4,w*.46);
+ for(let i=0;i<7900;i++){let z=rng(),theta=z*4.8+(i%2)*Math.PI+(rng()+rng()-1)*.55,rad=(z+.04)*R,xx=Math.cos(theta)*rad,yy=Math.sin(theta)*rad*.325+(rng()+rng()-1)*25;
+ let col=i%2?'148,144,255':'255,161,111';dot(c,xx,yy,rng()*.94,'rgba('+col+','+rng()*.58*(1-z)+')');if(i%90===0)light(c,xx,yy,rad*.16+22,'rgba('+col+','+(.075*(1-z))+')')}
+}
+
+const headline=(t,i)=>heading(t,i);
+function md(text){
+ let plain=String(text).replace(/^---\n[\s\S]*?\n---/,'').replace(/#vault=[\w-]+/g,'#private');
+ return '<div class="notes">'+plain.split('\n').map(l=>{
+ if(!l.trim()||/^\|[ -|:]+\|$/.test(l))return '';
+ if(/^#+ /.test(l))return '<h3>'+esc(tidy(l))+'</h3>';
+ let tokens=l.split(/(\[\[[^\]]+\]\]|!?\[[^\]\n]+\]\(https:\/\/[^\s)]+\))/g);
+ return '<p>'+tokens.map(t=>{
+ if(t.startsWith('[[')){let s=t.slice(2,-2).split('|')[0].split('/').pop().split('#')[0].replace(/\\$/,'');let n=catalog.find(n=>n.path.endsWith('/'+s+'.md'));return n?'<button class="chip" data-page="'+pageOf(n)+'">'+esc(n.title)+'</button>':esc(s)}
+ let m=parseLinks(t)[0];if(m)return '<a href="'+esc(m[1])+'" target="_blank" rel="noopener noreferrer">'+esc(m[0])+'</a>';
+ return esc(t.replace(/[*\x60]/g,'').replace(/^\s*-\s+/,'• '))}).join('')+'</p>'
+ }).join('')+'</div>'
+}
+const libraryLink=f=>'https://chatgpt.com/api/library/files/'+new URL(f.url).searchParams.get('file_id')+'/download';
+function fileView(f){let project=bytag(f.tag),pdf=isPDF(f);
+ return head(f.name.replaceAll('_',' '),pdf?'pdf':isGIS(f)?'db':'file',docOf(f))+'<p dir="auto">'+esc(f.name)+' · '+sizeText(f.size)+'</p>'+
+ link(libraryLink(f),'تنزيل الملف','افتحه بحساب ChatGPT الذي يملك الملف',f.name.split('.').pop().toUpperCase(),'download')+
+ link(f.url,pdf?'معاينة المستند':'صفحة الملف','إذا طلب تسجيل الدخول، افتح الصفحة بحسابك أولًا')+
+ (project?entry(project):'')+(['P05','P06'].includes(f.tag)?row('heat','عاين خلايا المركز الوظيفي','معاينة مرتبطة بالمشروع','map'):'')
+}
+function noteBody(n,src){
+ let id=pageOf(n),html=head(n.title,proj(n)?'folder':'file',id);
+ if(proj(n))html+='<div class="bar">'+act('pick',chosen===id?'إلغاء التحديد والعودة لأحدث مشروع':'تعيين كمشروع حالي','target')+chip('projects','مشاريعي','folder')+'</div>';
+ if(['P05','P06','P42','P44','P46'].includes(n.tag))html+=(db.gallery?.cbd?photo('cbd'):'')+row('heat','خريطة المركز التفاعلية','خلايا 500 م','map');
+ if(n.tag==='P16')html+=row('jamiah','ملفات حي الجامعة','المخطط واللوحات والعرض','cap');
+ if(n.tag==='P25')html+=row('ksu','ملتقى الجادة','العرض والبوستر','cap');
+ if(n.tag==='P60')html+=row('gallery','معرض الخرائط','','image');
+ let fs=n.tag?allFiles.filter(f=>f.tag===n.tag):[],tasks=n.tag?log.filter(l=>l.tag===n.tag):[],links=uniq(parseLinks(src),x=>x[1]).sort((a,b)=>bookPDF(b)-bookPDF(a)),rel=catalog.filter(m=>m!==n&&((n.tag&&m.tag===n.tag)||src.includes('[['+m.path.split('/').pop().slice(0,-3))));
+ if(tasks.length)html+='<h3>آخر نشاط</h3><div class="metadata">'+esc(tasks[0].title)+'<small>'+esc(tasks[0].author)+' · '+esc(tasks[0].date)+'</small></div>';
+ if(fs.length)html+='<h3>ملفات المشروع</h3>'+docs(fs);
+ if(links.length)html+='<details '+(links.length<6?'open':'')+'><summary>الروابط والمخرجات · '+links.length+'</summary>'+links.map(([t,u])=>link(u,t,new URL(u).hostname,/\.pdf/i.test(u)?'PDF':'')).join('')+'</details>';
+ if(rel.length)html+='<details><summary>الملاحظات المرتبطة · '+rel.length+'</summary>'+notes(rel)+'</details>';
+ if(tasks.length>1)html+='<details><summary>تاريخ المشروع · '+tasks.length+'</summary>'+tasks.map(l=>'<p>'+esc(l.title)+'<small>'+esc(l.author)+' · '+esc(l.date)+'</small></p>').join('')+'</details>';
+ return html+(src?md(src):privatePrompt())+noteLink(n.path,'نسخة GitHub')
+}
+function photo(k){return imgval(db.gallery?.[k])?'<button data-page="pic-'+esc(k)+'" style="width:100%"><img src="'+imgval(db.gallery[k])+'" class="cover" alt="'+esc(galTitles[k])+'"></button>':''}
+function heat(mode=2){
+ let cvs=$('#heat');if(!cvs)return;let c=cvs.getContext('2d'),r=2,w=cvs.width=cvs.clientWidth*r,h=cvs.height=cvs.clientHeight*r,rows=db.grid;
+ let xx=rows.map(d=>+d[1]),yy=rows.map(d=>+d[0]),x0=Math.min(...xx),y0=Math.min(...yy),nx=Math.max(...xx)-x0+1,ny=Math.max(...yy)-y0+1,step=Math.min((w-20)/nx,(h-28)/ny),a=(w-nx*step)/2,b=(h-ny*step)/2,mm=Math.max(...rows.map(d=>+d[mode]))||1;
+ const pos=d=>[a+(d[1]-x0)*step,b+(d[0]-y0)*step];
+ let colors=['#233654','#354576','#5662ac','#9262a7','#cf6688','#fa8868','#ffb250','#ffe08a','#fff0a4'];
+ function draw(sel){c.clearRect(0,0,w,h);for(let d of rows){let [x,y]=pos(d);c.fillStyle=colors[Math.min(8,Math.floor(Math.sqrt(Math.max(0,d[mode])/mm)*8.99))];c.fillRect(x,y,step-.8,step-.8)}
+ if(sel){let [x,y]=pos(sel);c.lineWidth=3;c.strokeStyle='white';c.strokeRect(x-1,y-1,step+1,step+1);$('#detail').textContent=(sel[4]||'خلية')+'  ·  متوسط المؤشر '+sel[2]+'  ·  '+sel[3]+' مبنى'} }
+ function hit(e){let rct=cvs.getBoundingClientRect(),x=(e.clientX-rct.left)*r,y=(e.clientY-rct.top)*r,d=rows.find(d=>d[1]===Math.floor((x-a)/step)+x0&&d[0]===Math.floor((y-b)/step)+y0);if(d)draw(d)}
+ cvs.onpointermove=hit;cvs.onpointerdown=hit;draw(rows.reduce((a,b)=>a[mode]>b[mode]?a:b))
+}
+function results(q){
+ let k=clean(q),match=s=>clean(s).includes(k);
+ let list=groups.filter(g=>match(g[1]+g[2])).map(g=>row(g[0],g[1],g[2],g[3])).join('')+featured.slice(0,3).filter(f=>match(f.join(' '))).map(feature).join('');
+ if(!k)return guide()+list+notes(catalog);
+ let exact=catalog.filter(n=>match(n.path)),more=catalog.filter(n=>!exact.includes(n)&&match((localText[n.path]||'').slice(0,80000)));
+ return list+notes(exact)+docs(allFiles.filter(f=>match(f.name+' '+f.tag)))+reading(books.filter(b=>match(b[0])))+skills.filter(s=>match(s.id+s.title)).map(skillRow).join('')+activity(log.filter(l=>match(l.title)).slice(0,20))+notes(more)||empty('لا توجد نتائج مطابقة.')+(!catalog.length?privatePrompt():'')
+}
+function pinsList(){
+ let map=new Map([...catalog.map(n=>[pageOf(n),()=>entry(n)]),...books.map(b=>[bkOf(b),()=>bookRow(b)]),...allFiles.map(f=>[docOf(f),()=>fileRow(f)]),...skills.map(s=>[skillOf(s),()=>skillRow(s)]),...pubProjects.map(f=>[f[0],()=>wrap(f[0],row(...f))])]);
+ return pins.map(k=>map.get(k)?.()||'').join('')||empty('اضغط النجمة بجانب أي مشروع أو مرجع أو ملف ليظهر هنا على هذا الجهاز.')
+}
+function personal(){
+ return heading('عني','user')+(catalog.length?'<div class="metadata">إياد بندر السلمي</div>'+notes(catalog.filter(n=>n.dir===1)):'')+row('prefs','تفضيلاتي','العمل والتصميم وقواعد الخرائط','star')+row('numbers','أرقامي','ملخص محتوى الذاكرة','layers')+(!catalog.length?privatePrompt():'')
+}
+function libraryView(page){
+ let count=(name,num)=>'<div class="metadata"><b>'+num+'</b> · '+name+'</div>',has=Object.keys(localText).length>0;
+ let selNotes=(t,i,a)=>heading(t,i)+(notes(a)||privatePrompt());
+ if(page==='private')return heading('ذاكرتي الخاصة','lock')+'<p>'+(token?'اتصال قراءة نشط · '+synced:db.saved?'نسخة محفوظة · '+dateFormat.format(new Date(db.saved)):catalog.length?'فهرس العناوين متاح. استورد الحزمة للمعاينات.':'اختر ملف Eyad-Memory.json لعرض مشاريعك وملفاتك على هذا الجهاز.')+'</p>'+
+ act('import','استيراد ملف الذاكرة','folder',true)+act('folder','فتح مجلد Obsidian','folder')+
+ '<label class="choice"><input type="checkbox" id="keep">احتفظ بنسخة في هذا المتصفح على جهازي الخاص</label><small>ملفك خاص. لا تشاركه. الحفظ الاختياري محلي وغير مشفّر. إغلاق الصفحة يمسح بيانات الجلسة فقط.</small>'+
+ '<input hidden style="display:none" type="file" id="pack" accept=".json,application/json"><input hidden style="display:none" type="file" id="folder" webkitdirectory multiple>'+
+ '<h3>مزامنة Claude وChatGPT</h3><p>تُقرأ التحديثات من سجل الذاكرة المشتركة عند الاتصال، وعند العودة للصفحة، وكل 5 دقائق وهي مفتوحة. تظهر المهام التي سجّلها المساعدان فقط.</p>'+
+ (token?act('sync','تحديث الآن','recent')+act('stop','قطع الاتصال','lock'):'<details><summary>ربط GitHub للقراءة فقط</summary><p>أنشئ رمزًا دقيق الصلاحيات لمستودع shared-memory فقط. اختر Contents للقراءة فقط ومدة قصيرة. لا ترسله في الدردشة. يُستخدم مع api.github.com في هذه الصفحة حتى إغلاقها.</p>'+link('https://github.com/settings/personal-access-tokens/new','إعداد الوصول على GitHub')+'<input type="password" id="access" autocomplete="off" placeholder="رمز GitHub المؤقت للقراءة" dir="ltr" aria-label="رمز GitHub">'+act('connect','اتصال واختبار القراءة','git')+'</details>')+
+ '<div id="notice" role="status"></div>'+row('recent','سجل المهام','','recent')+row('all','جميع الملاحظات','','list')+link(pathURL(card),'فتح فهرس العناوين القديم','بطاقة الخريطة في GitHub')+act('wipe','مسح النسخة المحلية وفصل المزامنة','lock');
+ if(page==='numbers')return heading('أرقامي','layers')+count('بطاقات المشاريع',catalog.filter(proj).length)+count('الملاحظات',catalog.length)+count('تحديثات Claude',log.filter(l=>l.who==='claude').length)+count('تحديثات ChatGPT وCodex',log.filter(l=>l.who==='astra').length)+count('ملفات مرتبطة',allFiles.length)+count('مراجع بروابط',books.length)+(has?'':privatePrompt());
+ if(page==='about')return personal();
+ if(page==='prefs')return selNotes('تفضيلاتي','star',catalog.filter(n=>n.dir===2));
+ if(page==='methods')return selNotes('مهارات ومنهجيات','layers',catalog.filter(n=>n.dir===9));
+ if(page==='planning')return selNotes('أسس التخطيط','map',catalog.filter(n=>n.dir===4));
+ if(page==='refnotes')return selNotes('ملاحظات البحث','book',catalog.filter(n=>n.dir===7));
+ if(page==='figures')return heading('تصاميم Figma','pen')+notes(catalog.filter(n=>n.dir===8))+(uniq(Object.values(localText).flatMap(parseLinks).filter(([t,u])=>/figma\.com/.test(u)),x=>x[1]).map(([t,u])=>link(u,t,'','Figma')).join('')||privatePrompt());
+ if(page==='pins')return heading('المثبّت','star')+pinsList();
+ if(page==='current'){let n=current();return n?noteBody(n,localText[n.path]||''):heading('المشروع الحالي','target')+empty('اختر مشروعًا من فهرسك. عند عدم وجود اختيار نعرض أحدث مشروع في السجل.')+privatePrompt()}
+ if(['recent','claude','astra'].includes(page)){
+ let a=log.filter(l=>page==='recent'||l.who===page),tags=[...new Set(a.map(l=>l.tag))].map(bytag).filter(Boolean);
+ return heading(page==='recent'?'آخر المهام':page==='claude'?'Claude':'ChatGPT Astra','recent')+'<div class="bar">'+[['recent','الكل'],['claude','Claude'],['astra','ChatGPT']].map(([k,t])=>chip(k,t,'spark',page===k)).join('')+'</div>'+(a.length?'<p>'+a.length+' تحديثًا في السجل · '+tags.length+' مشروعًا · '+(token?'آخر مزامنة '+synced:'نسخة محفوظة')+'</p>'+activity(a.slice(0,5))+'<details><summary>المشاريع المرتبطة</summary>'+notes(tags)+'</details><details><summary>ملفات مرتبطة بهذه المشاريع</summary>'+docs(allFiles.filter(f=>tags.some(n=>n.tag===f.tag)))+'</details>'+activity(a.slice(5)):privatePrompt())+chip('private','إعدادات المزامنة','recent')
+ }
+ if(['research','books','bookpdf'].includes(page))return heading('الكتب والمراجع','book')+'<div class="bar">'+[['research','الكل'],['bookpdf','PDF'],['books','روابط النشر'],['refnotes','ملاحظاتي']].map(([k,t])=>chip(k,t,k==='bookpdf'?'pdf':'book',k===page)).join('')+'</div>'+reading(books.filter(b=>page==='research'||(page==='bookpdf')===bookPDF(b)))+(!has?privatePrompt():'');
+ if(['skills','github','personal'].includes(page))return heading('المهارات','layers')+'<div class="bar">'+[['skills','الكل','layers'],['github','GitHub','git'],['personal','محلية','folder'],['methods','منهجياتي','book']].map(([k,t,i])=>chip(k,t,i,page===k)).join('')+'</div>'+docs(allFiles.filter(f=>f.tag==='P58'))+ordered(skills.filter(s=>page==='skills'||(page==='github')===!!s.url),skillRow,skillOf)+(!db.skills?.length?privatePrompt():'');
+ if(page==='pdf')return heading('ملفات PDF','pdf')+link(al+'files/al-jamiah-posters.pdf','لوحات حي الجامعة','3 لوحات','PDF','pdf')+link(al+'files/al-jamiah-presentation.pdf','العرض التفصيلي لحي الجامعة','78 شريحة','PDF','pdf')+docs(allFiles.filter(isPDF))+chip('bookpdf','مراجع PDF','book')+(!allFiles.length?privatePrompt():'');
+ if(page==='gallery')return heading('معرض الصور','image')+previews('gallery')+previews('public')+(!db.gallery?privatePrompt():'');
+ if(page.startsWith('pic-')){let k=page.slice(4);if(galTitles[k]&&imgval(db.gallery?.[k]))return heading(galTitles[k],'image')+photo(k)+'<a class="action" download="'+esc(k==='cbd'?'Jeddah-CBD.png':k)+'" href="'+imgval(db.gallery[k])+'">تنزيل الصورة</a> '+(k==='cbd'?chip('heat','التحليل المكاني','map'):chip('gallery','المعرض','image'))}
+ if(page==='heat')return heading('المركز الوظيفي','map')+(db.grid?.length?'<p>خلايا تحليلية بطول ضلع 500 م. اضغط خلية لقراءة بياناتها. تمثّل الخريطة عينة الدراسة ولا تحدد نطاقًا رسميًا.</p>'+act('metric','مؤشر التركز','map')+act('buildings','عدد المباني','layers')+'<canvas id="heat" aria-label="خريطة خلايا المركز الوظيفي"></canvas><div class="legend"></div><small>من المنخفض على اليمين إلى المرتفع على اليسار</small><div class="metadata" id="detail"></div>'+act('csv','تنزيل بيانات الخلايا','download')+photo('cbd')+notes(catalog.filter(n=>['P05','P06'].includes(n.tag)))+docs(allFiles.filter(f=>['P05','P06'].includes(f.tag))):privatePrompt()+noteLink(dirs[5]+'/EYAD-P05 المركز-الوظيفي-المستنتج-CBD.md','بطاقة المركز'));
+ if(page==='gis-source'){let links=Object.entries(localText).filter(([p])=>p.includes('فهرس الملفات السحابية')).flatMap(([,s])=>s.split('\n').flatMap(l=>parseLinks(l).filter(b=>b[1].includes('huggingface.co')).map(([t,u])=>link(u,l.split('|')[1]?.replaceAll('\x60','').trim()||t,'مجلد خاص · Hugging Face'))));return heading('مصادر البيانات','db')+notes(catalog.filter(n=>n.dir===6))+links.join('')+(!has?privatePrompt():'')}
+ if(page.startsWith('gis')){let a=allFiles.filter(isGIS).filter(f=>page==='gis'||(page==='gis-plan'?f.tag==='P57':page==='gis-cbd'?['P05','P06'].includes(f.tag):/commercial|POI|employment/i.test(f.name)));
+ return heading('الخرائط والبيانات','map')+'<div class="bar">'+[['gis','الكل'],['gis-plan','جدة 2045'],['gis-cbd','المركز'],['gis-poi','الأنشطة'],['gis-source','المصادر']].map(([k,t])=>chip(k,t,'db',k===page)).join('')+'</div>'+row('heat','المركز الوظيفي','معاينة الخلايا وتنزيل بياناتها','map')+docs(a)+(!allFiles.length?privatePrompt():'')+noteLink(special.cloud,'فهرس الملفات السحابية')}
+ if(page==='projects'||page==='past'){
+ let p=catalog.filter(n=>proj(n)&&(page==='projects'||n!==current())).sort((a,b)=>{let rank=n=>log.findIndex(l=>l.tag===n.tag);return (rank(a)<0?999:rank(a))-(rank(b)<0?999:rank(b))});
+ return heading(page==='past'?'المشاريع السابقة':'المشاريع','folder')+'<div class="bar">'+chip('current','المشروع الحالي','target')+chip('past','السابقة','recent')+chip('pdf','PDF','pdf')+chip('pins','المثبّت','star')+'</div>'+previews('cover')+pubProjects.map(f=>wrap(f[0],row(...f))).join('')+(notes(p)||privatePrompt())
+ }
+ return ''
+}
+
+const msg=s=>{let el=$('#notice');if(el)el.textContent=s};
+let livePaths=[],lastSync=0;
+async function remote(path,tree=false){
+ if(!token)throw Error();
+ const r=await fetch('https://api.github.com/repos/eyadban7-png/shared-memory/'+(tree?'git/trees/main?recursive=1':'contents/'+path.split('/').map(enc).join('/')+'?ref=main'),{method:'GET',headers:{Authorization:'Bearer '+token,Accept:tree?'application/vnd.github+json':'application/vnd.github.raw+json'},cache:'no-store',redirect:'error',credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(22000)});
+ if(!r.ok)throw Error();return tree?r.json():r.text()
+}
+async function sync(){
+ if(!token||isBusy)return;let st=++probe;isBusy=true;msg('جارٍ التحقق من سجل المهام…');
+ try{
+ let [tree,history]=await Promise.all([remote('',true),remote('سجل التحديثات.md')]);
+ if(!Array.isArray(tree.tree)||tree.truncated||!history.includes('سجل التحديثات'))throw Error();
+ if(st!==probe)return;
+ let names=tree.tree.filter(n=>n.type==='blob'&&dirs.includes(n.path.split('/')[0])&&n.path.endsWith('.md')).map(n=>n.path);
+ if(!names.length)throw Error();
+ db.log=history;livePaths=names;lastSync=Date.now();synced=dateFormat.format(new Date());rebuild();
+ if(['private','recent','astra','claude'].includes(active))show(active)
+ }catch{if(st===probe){token='';livePaths=[];rebuild();msg('تعذّرت المزامنة. بقيت النسخة السابقة. تحقّق من الاتصال ومن صلاحية القراءة للمستودع الخاص.')}}finally{isBusy=false}
+}
+setInterval(()=>{if(!document.hidden&&token&&Date.now()-lastSync>295000)sync()},15000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&token&&Date.now()-lastSync>30000)sync()});
+function home(){if(location.hash)history.pushState(null,'',location.pathname+location.search);show('');network('')}
+function go(page){if(active===page)return;location.hash=page}
+function closePanel(){history.pushState(null,'',location.pathname+location.search+(sel?'#graph-'+sel:''));show(sel?'graph-'+sel:'')}
 async function show(page){
-if(article.querySelector('#toast'))document.body.append($('#toast'));
-let ticket=++epoch;if(!page){active='';prev='';query='';article.replaceChildren();panel.close();return}
-let g=groups.find(g=>g[0]===page),n=catalog.find(n=>'n'+n.num===page);
-if(g||page==='all'||page==='search')prev=page;
-if(page==='jamiah'&&!prev)prev='university';
-active=page;let p=groups.find(g=>g[0]===prev);
-panel.style.setProperty('--hue',(g||p)?.[4]||'#ffa574');
-$('#crumb').innerHTML='<button data-home>الخريطة</button>'+(prev&&prev!==page?' / <button data-page="'+prev+'">'+(p?.[1]||(prev==='search'?'البحث':'الفهرس'))+'</button>':'');
-let html='';
-if(g){
-let items=forGroup(g);
-html=heading(g[1],g[3])+featured.filter(f=>f[4].split(' ').includes(page)).map(feature).join('');
-if(items.length)html+='<h3>من ذاكرتي · '+items.length+'</h3>'+items.map(entry).join('');
-html+='<h3>المجلدات في GitHub</h3>'+g[5].map(d=>link(pathURL(dirs[d],true),folderName(d),'المستودع الخاص','GitHub','folder')).join('');
-if(!catalog.length)html+=row('private','عرض الفهرس الخاص','افتح عناوين بقية الملاحظات داخل الخريطة','lock')
-}else if(n)html=await noteView(n);
-else if(page==='all'||page==='search'){
-html=heading(page==='all'?'فهرس الذاكرة':'البحث في الذاكرة')+'<input type="search" aria-label="بحث" placeholder="حي الجامعة، GIS، P16…" value="'+esc(page==='search'?query:'')+'">'+(catalog.length?'':'<button class="action" data-private>'+icon('lock')+'فتح الفهرس الخاص</button>')+'<div id="hits">'+results(page==='search'?query:'')+'</div>'
+ let ticket=++viewId;
+ if(!page||page.startsWith('graph-')){
+ active='';stack=[];query='';panel.close();article.replaceChildren();network(page.slice(6));return
+ }
+ let old=active;active=page;
+ if(old&&old!==page&&panel.open){if(stack.at(-1)===page)stack.pop();else stack.push(old)}
+ if(stack.length>14)stack.shift();
+ let g=groups.find(g=>g[0]===page),n=page==='current'?current():catalog.find(n=>pageOf(n)===page),file=allFiles.find(f=>docOf(f)===page),book=books.find(b=>bkOf(b)===page),sk=skills.find(s=>skillOf(s)===page);
+ panel.style.setProperty('--hue',(g||groups.find(g=>g[0]===sel))?.[4]||'#ffa574');
+ $('#crumb').innerHTML='<button data-home>الخريطة</button>'+(stack.length?' / <button data-back>رجوع</button>':'')+(page!=='search'?' / <button data-search>بحث</button>':'')+(page!=='pins'?' / <button data-page="pins">المثبّت</button>':'');
+ let html='';
+ if(n){
+ let content=localText[n.path]||'',warn='';
+ if(token){article.innerHTML=empty('جارٍ فتح أحدث نسخة…');if(!panel.open)panel.showModal();
+ try{let v=await remote(n.path);if(ticket!==viewId)return;content=localText[n.path]=v}
+ catch{warn=empty('تعذّر تحميل أحدث نسخة. المعروض هو المتاح على الجهاز.')}}
+ html=warn+noteBody(n,content);
+ }else if(file)html=fileView(file);
+ else if(book)html=head(book[0],'book',bkOf(book))+link(book[1],bookPDF(book)?'افتح ملف PDF':'افتح المصدر',new URL(book[1]).hostname,bookPDF(book)?'PDF':'',bookPDF(book)?'pdf':'link');
+ else if(sk)html=head(skillNames[sk.id]||sk.title,'layers',skillOf(sk))+(urlok(sk.url)?link(sk.url,'المصدر على GitHub',sk.id,'GitHub','git'):'')+(sk.text?act('copySkill','نسخ المهارة')+md(sk.text):'');
+ else if(page==='all'||page==='search'){if(page==='all')query='';html=heading(page==='all'?'فهرس الذاكرة':'ابحث في الذاكرة','search')+'<input type="search" placeholder="اسم المشروع، رقم البطاقة أو اسم الملف…" aria-label="بحث في الفهرس" value="'+esc(query)+'"><div id="hits">'+results(query)+'</div>'
 }else if(page==='jamiah'){
 html=heading('حي الجامعة','cap')+'<p>تجمعان · مشروع جماعي في مقرر URP 244 بجامعة الملك عبدالعزيز. كيف يصل سكان الحي إلى احتياجاتهم اليومية مشيًا خلال 15 دقيقة؟</p>'+link(al+'files/al-jamiah-posters.pdf','لوحات المشروع','3 لوحات · 3.6 MB','PDF','file')+link(al+'files/al-jamiah-presentation.pdf','العرض التفصيلي','78 شريحة · 14 MB','PDF','file')+link(al,'صفحة حي الجامعة','معاينة العمل المنشور','City Frames');
 let file=catalog.find(n=>n.tag==='P16');
@@ -353,47 +591,56 @@ if(!file)html+=noteLink(dirs[5]+'/EYAD-P16 تجمعان-حي-الجامعة-URP-
 html+=act('share','نسخ رابط المشروع','link')
 }else if(page==='ksu')html=heading('ملتقى الجادة','cap')+'<p>أنسنة المنطقة الأكاديمية بجامعة الملك سعود. استكشف رحلة المشاة بين الكليات ومقترح تطوير مساراتها.</p>'+link(pub+'ksu-humanization/','العرض التفاعلي والبوستر','20 شريحة ومشاهد المشروع')+noteLink(dirs[5]+'/EYAD-P25 أنسنة-الحرم-وممر-الكليات.md','بطاقة المشروع');
 else if(page==='frames')html=heading('City Frames','pen')+link(pub+'city-frames/','موقع البورتفوليو')+row('jamiah','الفصل الأول · حي الجامعة','ملصقات وعرض تفصيلي','cap')+noteLink(dirs[5]+'/EYAD-P17 City-Frames-بورتفوليو-التخطيط-الحضري.md','ملفات البورتفوليو وملاحظاته');
-else if(page==='private'){
-html=heading('فهرسي الخاص','lock')+(catalog.length?'<p>'+esc($('#hint').textContent)+'</p>'+act('clear','إغلاق الفهرس الخاص','lock')+row('all','تصفّح الملاحظات','','list'):'<p>للوصول إلى عناوين الملاحظات، افتح بطاقة الخريطة بحساب GitHub المصرّح له واضغط على «فتح خريطتي الخاصة».</p>')+
-link(pathURL(card),'فتح بطاقة الخريطة','يتطلب تسجيل الدخول إلى GitHub','GitHub','lock')+
-'<h3>آخر نسخة على جهازي</h3><p>اختر مجلد «الذاكرة-المشتركة» لقراءة الملاحظات هنا. يبقى المحتوى في هذه الصفحة على جهازك، ويُغلق عند تحديثها. يُستبعد الأرشيف والمجلدات المخفية.</p>'+act('local','اختر مجلد الذاكرة','folder',true)+'<input hidden style="display:none" type="file" webkitdirectory multiple id="folder"><div role="status" id="notice"></div>'+noteLink('فهرس.md','الفهرس الحالي في GitHub');
-if(info.hf&&/^https:\/\/huggingface\.co\/datasets\/[\w-]+\/[\w-]+$/.test(info.hf))html+=link(info.hf,'مخزن الملفات الكبيرة','','Hugging Face')
-}else if(page==='join'){
-html=$('#assist').innerHTML.replace('<pre>','<details><summary>اقرأ التعليمات كاملة</summary><pre>').replace('</pre>','</pre></details>').replace('<a href="./assistant.txt">','<a class="row" href="./assistant.txt" target="_blank" rel="noopener">')+act('invite','نسخ رابط الربط','link',true)+act('copy','نسخ طلب الانضمام')+'<div id="notice" role="status"></div>'+noteLink('00-ربط-المساعدين.md','سجل المساعدين الخاص');
-}else html=heading('المسار غير متاح')+row('private','افتح الفهرس الخاص','إذا كان المسار من فهرس سابق، افتحه من جديد.','lock');
-if(epoch!==ticket)return;
-article.innerHTML=html;article.scrollTop=0;if(!panel.open)panel.showModal();
-let input=article.querySelector('[type=search]');if(input){input.oninput=()=>{query=input.value;$('#hits').innerHTML=results(input.value)};if(page==='search')input.focus()}
+
+else if(page==='join')html=$('#assist').innerHTML.replace('<pre>','<details><summary>اقرأ التعليمات كاملة</summary><pre>').replace('</pre>','</pre></details>').replace('<a href="./assistant.txt">','<a class="row" href="./assistant.txt" target="_blank" rel="noopener">')+act('invite','نسخ رابط الربط','link',true)+act('copy','نسخ طلب الانضمام')+'<div id="notice" role="status"></div>'+noteLink('00-ربط-المساعدين.md','سجل المساعدين الخاص');
+ else {html=libraryView(page);if(!html&&g)html=heading(g[1],g[3])+featured.filter(f=>f[4].split(' ').includes(page)).map(feature).join('')+notes(forGroup(g))+(!catalog.length?privatePrompt():'');if(!html)html=privatePrompt()}
+ if(ticket!==viewId)return;
+ if(pubProjects.some(f=>f[0]===page))html='<div class="bar">'+pin(page)+'<small>تثبيت المشروع</small></div>'+html;
+ article.innerHTML=html;article.scrollTop=0;if(!panel.open)panel.showModal();
+ if(page==='heat')requestAnimationFrame(()=>heat());
+ let input=article.querySelector('[type=search]');if(input){input.oninput=()=>{query=input.value;$('#hits').innerHTML=results(input.value)};if(page==='search')input.focus()}
+ if(page==='private'){
+ $('#pack').onchange=async e=>{let file=e.target.files[0];if(!file)return;let keep=$('#keep').checked;try{if(file.size>24000000)throw Error();let p=JSON.parse(await file.text());applyPack(p);if(keep)await dbStore('put',p);else await dbStore('clear').catch(()=>{});go('recent')}catch{msg('تحقّق من اختيار ملف Eyad-Memory.json، وجرّب بدون الحفظ الدائم.')}};
+ $('#folder').onchange=async e=>{try{let list=Array.from(e.target.files).map(f=>[f.webkitRelativePath.split('/').slice(1).join('/'),f]);
+ if(!list.some(([n])=>n==='00-ابدأ-هنا.md'))throw Error();
+ let notes={},keep=$('#keep').checked,lg='';
+ for(let [name,f] of list){if(f.size>2500000)continue;if(name==='سجل التحديثات.md')lg=await f.text();if(dirs.includes(name.split('/')[0])&&name.endsWith('.md')&&!name.includes('/.'))notes[name]=await f.text()}
+ let p={skills:[],files:[],grid:[],...db,notes,log:lg,saved:new Date().toISOString(),kind:'eyad.v3'};applyPack(p);if(keep)await dbStore('put',p);go('recent')
+ }catch{msg('اختر المجلد الرئيسي للذاكرة من جهازك.')}}}
 }
-async function copyValue(v){try{await navigator.clipboard.writeText(v);let msg=$('#notice')||$('#toast');if(msg.id==='toast')article.append(msg);msg.textContent='تم النسخ';msg.style.opacity=1;clearTimeout(toastTimer);toastTimer=setTimeout(()=>{msg.textContent='';msg.style.opacity=0;if(msg.id==='toast')document.body.append(msg)},2200)}catch{let a=document.createElement('input');a.value=v;article.append(a);a.select()}}
-function command(k){
-if(k==='local'){if(!$('#folder')){history.pushState(null,'','#private');show('private')}
-let input=$('#folder');input.onchange=async()=>{
-let files=[...input.files].map(f=>[f.webkitRelativePath.split('/').slice(1).join('/'),f]);
-if(!files.some(([n])=>n==='فهرس.md')||!files.some(([n])=>n==='00-ابدأ-هنا.md')){$('#notice').textContent='اختر المجلد الرئيسي الذي يحتوي على فهرس.md';return}
-let entries=files.filter(([n])=>dirs.includes(n.split('/')[0])&&n.endsWith('.md')&&!n.includes('/.'));
-if(!entries.length){$('#notice').textContent='لم أجد ملاحظات داخل أقسام الذاكرة.';return}
-local=new Map(entries);let f=entries.find(([n])=>n.includes('EYAD-P16 '))?.[1],figma=f&&(await f.text()).match(/https:\/\/www\.figma\.com\/design\/[A-Za-z0-9]+\//)?.[0];
-ingest({names:[...local.keys()],figma});go('all')};input.click()}
-if(k==='clear')reset();
-if(k==='share')copyValue(site+'#jamiah');
-if(k==='invite')copyValue(site+'assistant.txt');
-if(k==='copy')copyValue('أطلب منك الانضمام إلى ذاكرتي المشتركة. تحقّق من القراءة، وسجّل مساعدتك إذا كان موصّل GitHub يسمح بالكتابة.\n'+$('#assist pre').textContent)
+async function copyValue(v){try{await navigator.clipboard.writeText(v);let el=$('#notice')||document.createElement('p');if(!el.parentNode)article.prepend(el);el.textContent='تم النسخ';setTimeout(()=>el.textContent='',2400)}catch{let a=document.createElement('textarea');a.value=v;article.prepend(a);a.select()}}
+async function command(k){
+ if(k==='import')$('#pack').click();
+ if(k==='folder')$('#folder').click();
+ if(k==='clear'||k==='stop'||k==='wipe'){probe++;token='';livePaths=[];synced='';if(k==='wipe'){db={};localText={};catalog=[];info={};await dbStore('clear').catch(()=>{})}rebuild();show('private')}
+ if(k==='connect'){let v=$('#access').value.trim();$('#access').value='';if(!/^github_pat_[A-Za-z0-9_]{40,}$/.test(v)){msg('استخدم رمز GitHub دقيق الصلاحيات للقراءة فقط.');return}token=v;sync()}
+ if(k==='sync')sync();
+ if(k==='pick'){let n=active==='current'?current():catalog.find(n=>pageOf(n)===active);if(n){chosen=chosen===pageOf(n)?'':pageOf(n);saveOpt('current',chosen);rebuild();show(active)}}
+ if(k==='metric'||k==='buildings')heat(k==='metric'?2:3);
+ if(k==='csv'){let data='row,col,functional_mean,building_count,district\n'+db.grid.map(line=>line.map(v=>'"'+String(v).replaceAll('"','""')+'"').join(',')).join('\n');let a=document.createElement('a');a.download='Jeddah-CBD-500m.csv';a.href=URL.createObjectURL(new Blob(['\ufeff',data],{type:'text/csv'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
+ if(k==='copySkill')copyValue(skills.find(s=>skillOf(s)===active).text);
+ if(k==='share')copyValue(site+'#jamiah');
+ if(k==='invite')copyValue(site+'assistant.txt');
+ if(k==='copy')copyValue('أطلب منك الانضمام إلى ذاكرتي المشتركة والتحقق من صلاحياتك أولًا.\n'+$('#assist pre').textContent)
 }
 function zoom(delta=0){scale=delta?Math.min(1.85,Math.max(.7,scale+delta*.15)):1;if(scale<=1)tx=ty=0;$('#pct').textContent=Math.round(scale*100)+'%';$('#map').style.transform='translate('+tx+'px,'+ty+'px) scale('+scale+')';$('#view').style.cursor=scale>1?'grab':''}
 let view=$('#view');
 view.onpointerdown=e=>{if(scale>1&&!e.target.closest('button')){drag=[e.clientX-tx,e.clientY-ty];view.setPointerCapture(e.pointerId)}};
 view.onpointermove=e=>{if(!drag)return;let w=view.clientWidth*(scale-1)/2,h=view.clientHeight*(scale-1)/2;tx=Math.min(w,Math.max(-w,e.clientX-drag[0]));ty=Math.min(h,Math.max(-h,e.clientY-drag[1]));$('#map').style.transform='translate('+tx+'px,'+ty+'px) scale('+scale+')'};
 view.onlostpointercapture=view.onpointercancel=view.onpointerup=()=>drag=null;
+
 document.addEventListener('click',e=>{
 let b=e.target.closest('button');if(!b)return;let d=b.dataset;
-if('home'in d||'close'in d)home();
+if('home'in d)home();if('close'in d)closePanel();
+if('back'in d)go(stack.at(-1)||'all');
+if('brain'in d){if(sel)home();else go('graph-brain')}
 if(d.page)go(d.page);
+if(d.pin){let id=d.pin;pins=pins.includes(id)?pins.filter(a=>a!==id):[id,...pins];saveOpt('pins',pins);Q('[data-pin]').filter(x=>x.dataset.pin===id).forEach(x=>x.outerHTML=pin(id));if(active==='pins')show('pins');network(sel)}
 for(let k of ['all','search','private','join'])if(k in d)go(k);
 if('zoom'in d)zoom(+d.zoom);if('fit'in d)zoom();
 if(d.cmd)command(d.cmd)
 });
-panel.oncancel=e=>{e.preventDefault();home()};panel.onclick=e=>{if(e.target===panel)home()};
+panel.oncancel=e=>{e.preventDefault();closePanel()};panel.onclick=e=>{if(e.target===panel)closePanel()};
 document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();go('search')}});
 async function route(){
 let key=location.hash.slice(1);
@@ -401,10 +648,15 @@ if(key.startsWith('vault=')){
 history.replaceState(null,'',location.pathname);
 try{let raw=key.slice(6).replaceAll('-','+').replaceAll('_','/');if(raw.length>16000)throw Error();
 let bytes=Uint8Array.from(atob(raw),c=>c.charCodeAt(0));
-let body=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));let data=await new Response(body).json();local.clear();ingest(data);show('')}
+let body=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));let data=await new Response(body).json();local.clear();if(!Object.keys(localText).length)ingest(data);rebuild();show('')}
 catch{show('private');$('#notice').textContent='تعذّر فتح هذه النسخة. اختر المجلد المحلي أو افتح الفهرس في GitHub.'}return}
 show(key)}
-window.onhashchange=route;window.onresize=()=>{zoom();wires()};route();wires();requestAnimationFrame(()=>requestAnimationFrame(brain));document.fonts.ready.then(wires);
+
+window.onhashchange=route;window.onresize=()=>{zoom();wires();cosmos();if(active==='heat')heat()};
+async function start(){
+ rebuild();requestAnimationFrame(()=>requestAnimationFrame(brain));let prev=await dbStore('get').catch(()=>null);if(prev)try{applyPack(prev)}catch{}await route();document.fonts.ready.then(()=>{wires();cosmos()})
+}
+start();
 
 </script><!-- LobeHub brand icons
 MIT License
@@ -430,3 +682,4 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
  -->
 </body></html>
+
